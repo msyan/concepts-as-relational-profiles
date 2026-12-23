@@ -1,0 +1,14 @@
+{"templates": [
+  {"id": "t01", "text": "The word X means", "syntax_role": "subject"},
+  {"id": "t02", "text": "I thought about X", "syntax_role": "object"},
+  {"id": "t03", "text": "She described the X", "syntax_role": "object"},
+  {"id": "t04", "text": "We discussed X yesterday", "syntax_role": "object"},
+  {"id": "t05", "text": "This X is", "syntax_role": "subject"},
+  {"id": "t06", "text": "A X can be", "syntax_role": "subject"},
+  {"id": "t07", "text": "He mentioned X", "syntax_role": "object"},
+  {"id": "t08", "text": "The X was", "syntax_role": "subject"},
+  {"id": "t09", "text": "They saw a X", "syntax_role": "object"},
+  {"id": "t10", "text": "Everyone knows X", "syntax_role": "object"},
+  {"id": "t11", "text": "Consider the X", "syntax_role": "object"},
+  {"id": "t12", "text": "X is a word", "syntax_role": "subject"}
+]}

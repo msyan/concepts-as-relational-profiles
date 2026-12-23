@@ -1,0 +1,2217 @@
+{
+ "config": {
+  "source": "module3_pilot_vocab.json + module3_vocab_draft_{a,b,c}.json",
+  "n_ambiguous": 45,
+  "n_control": 12,
+  "templates_per_sense_family": 16,
+  "templates_per_control_family": 8,
+  "filter": "single-token spaced form (GPT-NeoX); not in mixed-136 probes",
+  "tokenizer_model": "pythia-160m"
+ },
+ "ambiguous": [
+  {
+   "word": "bank",
+   "families": {
+    "river": [
+     "We had a picnic on the grassyX near the slow river.",
+     "The fisherman sat on theX all morning without a catch.",
+     "They moored the boat to theX under the willow trees.",
+     "Children threw stones from theX into the calm water.",
+     "The otter slid down the muddyX and disappeared.",
+     "Wild flowers grew along theX of the winding stream.",
+     "He built a small fire on theX as dusk fell.",
+     "The path follows theX for two miles upstream.",
+     "Flood water rose above theX and entered the fields.",
+     "She sketched the old bridge from theX at noon.",
+     "A heron stood motionless on theX watching fish.",
+     "We tied our canoe to a root on the steepX.",
+     "Willows lean over theX where the current slows.",
+     "They found footprints in the softX by the ford.",
+     "On the farX a row of poplars swayed in the wind.",
+     "Reeds crowded theX where the herons nest."
+    ],
+    "money": [
+     "TheX approved our mortgage after a long review.",
+     "She went to theX to deposit the company checks.",
+     "TheX raised interest rates for the third time.",
+     "He works at aX in the financial district.",
+     "Investors worried when theX reported huge losses.",
+     "TheX charged a fee for the international transfer.",
+     "They robbed theX on Main Street in broad daylight.",
+     "My salary goes into theX at the end of each month.",
+     "The centralX intervened to stabilize the currency.",
+     "We negotiated a loan with theX for the new factory.",
+     "TheX froze the account after suspicious transactions.",
+     "She keeps her savings in a small localX.",
+     "The investmentX advised on the merger deal.",
+     "A queue formed outside theX before it opened.",
+     "TheX saw its shares fall after the scandal broke.",
+     "He called theX to dispute the charge."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "bat",
+   "families": {
+    "animal": [
+     "A small brownX flew out of the cave at dusk.",
+     "We saw aX hanging upside down in the old barn.",
+     "TheX flapped its leathery wings and vanished into the night sky.",
+     "During the hike, aX swooped past us chasing moths.",
+     "AX rested quietly in the dark corner of the attic.",
+     "The children watched aX circle the streetlamp catching insects.",
+     "At twilight a tinyX darted across the garden hunting mosquitoes.",
+     "Our guide pointed out aX roosting inside the hollow tree.",
+     "The veterinarian examined the injuredX and wrapped its fragile wing.",
+     "AX slipped through the open window and circled our bedroom.",
+     "We heard theX squeak softly above us in the cave.",
+     "Every evening aX leaves its roost to feed on flying insects.",
+     "The scientist tagged theX to study its long migration route.",
+     "A furryX clung to the rock wall while we walked past.",
+     "The flashlight beam startled aX sleeping beneath the wooden rafters.",
+     "In the museum we saw a preservedX with its wings spread wide."
+    ],
+    "equipment": [
+     "The boy gripped the woodenX tightly and waited for the pitch.",
+     "She swung theX with all her strength and missed the ball.",
+     "He keeps his favoriteX in the garage next to the gloves.",
+     "The manager handed a newX to the youngest player on the team.",
+     "My uncle gave me a signedX from his favorite baseball season.",
+     "The aluminumX felt much lighter than the old wooden one.",
+     "He leaned theX against the fence while he tied his shoes.",
+     "The player rubbed dirt on theX to improve his grip.",
+     "We bought a cheapX at the sporting goods store yesterday.",
+     "TheX cracked loudly when it connected with the fastball.",
+     "She practices her swing with a heavyX every morning.",
+     "His father taught him how to hold theX correctly.",
+     "The team bought each player a brand-newX before the tournament.",
+     "A heavyX rested on his shoulder as he watched the pitcher.",
+     "The little league team keeps everyX in a canvas bag.",
+     "He tapped theX against home plate before taking his stance."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "bark",
+   "families": {
+    "tree": [
+     "The roughX of the old oak felt warm in the sun.",
+     "She peeled a strip ofX from the birch tree.",
+     "Ants crawled across the thickX covering the pine trunk.",
+     "The gardener noticed fungus growing on the dampX.",
+     "We carved our initials into the softX of the beech.",
+     "The beaver chewed through theX to reach the tender wood.",
+     "Rain soaked theX and darkened the whole trunk.",
+     "He pressed his palm against the crackedX of the maple.",
+     "Green moss spread slowly across the dampX of the elm.",
+     "The woodpecker pried loose a piece ofX searching for grubs.",
+     "Strips ofX hung from the eucalyptus after the dry season.",
+     "The children collected fallenX for their school art project.",
+     "A squirrel hid its nuts beneath a loose flap ofX.",
+     "The forester scraped theX to check for beetle damage.",
+     "Smooth grayX covered the young tree in the front yard.",
+     "She used driedX as kindling to start the campfire."
+    ],
+    "dog-sound": [
+     "The suddenX of the neighbor's dog woke me before dawn.",
+     "We heard a sharpX coming from behind the wooden fence.",
+     "The dog gave a loudX whenever the mail carrier approached.",
+     "Her puppy's high-pitchedX echoed through the quiet house.",
+     "A deepX from the yard warned us that someone had arrived.",
+     "The terrier answered every passing siren with a franticX.",
+     "I recognized my dog'sX from all the way down the street.",
+     "The angryX behind the door made the delivery driver hesitate.",
+     "Each knock at the door triggered anotherX from the little poodle.",
+     "The hound'sX carried across the fields on the still night air.",
+     "She flinched at the suddenX that erupted beside her.",
+     "A hoarseX told us the old dog had been restless all afternoon.",
+     "The playfulX of the beagle greeted us at the gate.",
+     "We could barely hear the movie over the constantX next door.",
+     "One sharpX from the shepherd sent the sheep moving again.",
+     "The recording played a fierceX to scare away intruders."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "bolt",
+   "families": {
+    "fastener": [
+     "He tightened the lastX with his wrench and stepped back.",
+     "The mechanic replaced every rustyX on the old engine block.",
+     "She found a looseX rattling around at the bottom of the toolbox.",
+     "Each steelX had to be screwed in by hand first.",
+     "The worker checked that everyX on the beam was secure.",
+     "We need a longerX to hold these two boards together.",
+     "The oldX snapped when he tried to loosen it.",
+     "He sorted every nut andX into separate small bins.",
+     "The hardware store sells that size ofX by the dozen.",
+     "A singleX holds the whole bracket against the wall.",
+     "She greased the threads of theX before inserting it.",
+     "The assembly manual shows where eachX should be placed.",
+     "He dropped theX and heard it roll under the workbench.",
+     "The shelf is anchored to the wall with one heavyX.",
+     "They counted eachX twice before packing the repair kit.",
+     "The plumber removed the corrodedX and installed a new one."
+    ],
+    "lightning": [
+     "A suddenX of lightning split the dark sky above the lake.",
+     "TheX struck the tall pine and set it on fire.",
+     "We watched a brilliantX flash across the horizon during the storm.",
+     "A blindingX lit up the entire valley for a split second.",
+     "The thunder came seconds after theX disappeared.",
+     "Everyone gasped when a jaggedX hit the church tower.",
+     "The storm produced one violentX after another all evening.",
+     "A singleX illuminated the clouds from inside.",
+     "She counted the seconds between theX and the thunderclap.",
+     "The radio warned that anyX could start a wildfire tonight.",
+     "A forkedX danced over the ocean as the rain began.",
+     "The old barn was splintered by aX during last night's storm.",
+     "He photographed a spectacularX branching across the sky.",
+     "The children hid under blankets whenever aX flashed nearby.",
+     "A powerfulX knocked out electricity across the whole neighborhood.",
+     "We saw theX hit the water far beyond the harbor wall."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "bow",
+   "families": {
+    "ribbon": [
+     "She tied a pinkX in her daughter's hair before school.",
+     "The gift was wrapped in gold paper with a redX.",
+     "He carefully adjusted theX on the package before handing it over.",
+     "A satinX decorated the top of every invitation box.",
+     "The little girl wore a whiteX on each braid.",
+     "She looped the ribbon into a neatX on the present.",
+     "The puppy chewed theX off the gift before anyone noticed.",
+     "A wide blueX held the curtains back on each side.",
+     "He pinned a smallX to his lapel for the charity event.",
+     "The dress had a velvetX stitched at the waist.",
+     "She practiced tying the perfectX for the wedding favors.",
+     "A floppyX sat crooked on top of the birthday hat.",
+     "The florist added a lacyX to the bouquet of white roses.",
+     "Each basket was finished with a cheerful yellowX.",
+     "The cat pawed at theX dangling from the wreath.",
+     "She untied theX slowly and opened the small box."
+    ],
+    "archery": [
+     "The archer raised hisX and aimed at the distant target.",
+     "She strung theX carefully before the competition began.",
+     "He carved his firstX from a flexible yew branch.",
+     "The hunter carried aX and a quiver of arrows.",
+     "She drew theX back slowly and released the arrow.",
+     "The oldX hung above the fireplace next to the arrows.",
+     "He practiced with hisX in the field every weekend.",
+     "The string on herX snapped during the final round.",
+     "A skilled archer can bend a heavyX with steady arms.",
+     "The museum displays aX used by medieval soldiers.",
+     "He waxed the string of hisX to protect it from rain.",
+     "She bought a compoundX for the hunting trip this fall.",
+     "The instructor showed the students how to hold theX.",
+     "His grandfather taught him to make aX by hand.",
+     "TheX felt balanced and smooth in her practiced grip.",
+     "They hung theX on the cabin wall beside the quiver."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "bridge",
+   "families": {
+    "structure": [
+     "We drove across the longX that spans the river.",
+     "The old stoneX was closed for repairs last week.",
+     "A newX connects the island to the mainland.",
+     "They stood on theX and watched the boats pass underneath.",
+     "The suspensionX swayed slightly in the strong wind.",
+     "Cyclists cross the narrowX every morning on their commute.",
+     "The floodwater rose nearly to the deck of theX.",
+     "Engineers inspected the steelX for signs of rust.",
+     "A covered woodenX attracts many tourists to the valley.",
+     "The train slowed as it rolled over the ironX.",
+     "From the hill we could see theX stretching across the bay.",
+     "The city built a pedestrianX over the busy highway.",
+     "Ice made the surface of theX dangerously slippery this morning.",
+     "The middle of theX lifted to let the tall ship pass.",
+     "Pigeons nested in the beams beneath the old railwayX.",
+     "We stopped the car on theX to photograph the sunset."
+    ],
+    "card-game": [
+     "My grandparents playX with their friends every single week.",
+     "She learnedX from her aunt and now plays competitively.",
+     "The community hall hosts aX tournament every spring.",
+     "He keeps a score pad beside him during everyX game.",
+     "We need a fourth player for ourX game tonight.",
+     "She bid three hearts during a tense round ofX.",
+     "They stayed up late finishing one last rubber ofX.",
+     "He teachesX to beginners at the senior center.",
+     "The retired couple met at aX table forty years ago.",
+     "She keeps herX cards in a worn leather case.",
+     "Winning theX championship took years of careful practice.",
+     "They argued about the bidding rules during theX match.",
+     "He read a book about advancedX strategy last winter.",
+     "Our friends invited us over for dinner andX.",
+     "The tournament director paired theX players by skill level.",
+     "She sorted her hand carefully before making the firstX bid."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "bug",
+   "families": {
+    "insect": [
+     "A small greenX crawled across the kitchen window.",
+     "She found aX hiding under the flower pot.",
+     "The children watched aX climb up the blade of grass.",
+     "He gently brushed theX off his sleeve.",
+     "A colorfulX landed on her notebook during the picnic.",
+     "The garden was full of every kind ofX after the rain.",
+     "We lifted the rock and saw aX scurry away.",
+     "The bird snatched aX right off the leaf.",
+     "She screamed when aX flew into her hair.",
+     "A tinyX made its home inside the old log.",
+     "He caught theX in a jar to show his students.",
+     "The porch light attracted a largeX every summer evening.",
+     "She sketched theX in her field notebook with great care.",
+     "AX bit my ankle while we sat by the campfire.",
+     "The exterminator identified theX as a harmless local species.",
+     "We watched theX crawl between the stems near the pond."
+    ],
+    "software-flaw": [
+     "The programmer spent all morning fixing aX in the code.",
+     "A seriousX crashed the app whenever users logged in.",
+     "She reported theX to the development team right away.",
+     "The update finally fixed theX that deleted saved files.",
+     "He found aX in the payment system during testing.",
+     "The testers discovered a strangeX just before the release.",
+     "EveryX in the database code has been documented and assigned.",
+     "A tinyX caused the screen to freeze at startup.",
+     "The engineer traced theX to a missing line of code.",
+     "Users complained about aX that erased their settings.",
+     "The team stayed late to patch a criticalX.",
+     "She could reproduce theX only on older phones.",
+     "A hiddenX slipped through review and reached the customers.",
+     "The intern accidentally introduced aX into the login page.",
+     "They logged theX in the tracker and set a priority.",
+     "Fixing that stubbornX took the whole department two weeks."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "cane",
+   "families": {
+    "walking-stick": [
+     "The old man leaned on hisX as he crossed the street.",
+     "She bought her grandfather a sturdy woodenX for his birthday.",
+     "He tapped hisX along the sidewalk as he walked slowly.",
+     "The hiker used a carvedX on the steep trail.",
+     "HerX slipped on the wet tiles and she nearly fell.",
+     "He hung hisX on the back of the chair.",
+     "The doctor suggested she use aX until her knee heals.",
+     "A brass-handledX stood in the umbrella stand by the door.",
+     "She gripped theX tightly while climbing the stairs.",
+     "His father carved theX from a single piece of oak.",
+     "The elderly woman set herX beside the park bench.",
+     "He walked with aX after the hip surgery.",
+     "TheX wobbled because its rubber tip had worn smooth.",
+     "She adjusted the height of her new aluminumX.",
+     "He offered help, but she insisted on using her ownX.",
+     "The museum displayed aX that once belonged to a famous senator."
+    ],
+    "sugar-plant": [
+     "The farmers harvested the tallX by hand at dawn.",
+     "Fields ofX stretched all the way to the river.",
+     "The mill crushes theX to extract its sweet juice.",
+     "Workers burned the dry leaves off theX before cutting.",
+     "A truck loaded withX rumbled down the dirt road.",
+     "The plantation grows mostlyX and a few rows of pineapple.",
+     "Rain this season has been good for theX crop.",
+     "She chewed a piece of rawX on the way home.",
+     "The price ofX fell after the record harvest.",
+     "They plantedX along the wetter edges of the farm.",
+     "The vendor pressed freshX into a sweet cold drink.",
+     "Tall stalks ofX swayed in the warm wind.",
+     "The refinery buysX from small farms across the valley.",
+     "He cut theX with a long blade and stacked it.",
+     "The sweet smell of crushedX filled the mill yard.",
+     "Much of the island'sX is turned into raw sugar."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "capital",
+   "families": {
+    "city": [
+     "We flew to theX for a week of sightseeing.",
+     "TheX is located in the northern part of the country.",
+     "She moved to theX for a government job.",
+     "The protesters gathered in the main square of theX.",
+     "Traffic in theX is terrible during rush hour.",
+     "They visited museums and palaces all across theX.",
+     "TheX was moved to a more central location decades ago.",
+     "He took a train from the coast to theX.",
+     "The president's residence sits in the heart of theX.",
+     "Many embassies are located in theX near the river.",
+     "TheX has grown rapidly over the past twenty years.",
+     "She found theX crowded, noisy, and full of life.",
+     "A new subway line opened in theX last year.",
+     "TheX hosts the country's largest parade every spring.",
+     "We rented an apartment in theX for the summer.",
+     "The flight from theX to the coast takes two hours."
+    ],
+    "money": [
+     "The startup raised enoughX to hire twenty new engineers.",
+     "She invested herX in a small bakery downtown.",
+     "The bank required moreX before approving the loan.",
+     "He pooled hisX with two partners to buy the building.",
+     "The company burned through itsX in the first year.",
+     "Investors supplied theX needed to launch the product.",
+     "They reinvested theX back into the growing business.",
+     "Without outsideX, the farm would have closed years ago.",
+     "The fund providesX to young companies in the region.",
+     "She calculated how muchX the expansion would require.",
+     "His family contributed theX for his first restaurant.",
+     "The venture failed despite having plenty ofX.",
+     "They raisedX through a public offering last spring.",
+     "The factory expansion tied up most of their availableX.",
+     "He protected hisX by spreading it across many industries.",
+     "The report shows how muchX flowed into the sector."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "cell",
+   "families": {
+    "biology": [
+     "The students examined a plantX under the microscope.",
+     "A singleX can divide into two identical copies.",
+     "The scientist stained theX so its nucleus became visible.",
+     "EveryX in your body contains the same genetic material.",
+     "The image shows aX splitting during the growth process.",
+     "She studied how theX repairs damage to its membrane.",
+     "A healthyX gets energy from tiny structures called mitochondria.",
+     "The virus invades aX and forces it to make copies.",
+     "He drew a diagram of aX for the biology exam.",
+     "The drug targets anyX that divides too quickly.",
+     "Each bloodX lives for only a few months.",
+     "They grew a humanX in a dish for the experiment.",
+     "The membrane around theX controls what enters and leaves.",
+     "Under the lens, theX looked like a tiny oval blob.",
+     "A nerveX can stretch over a meter in length.",
+     "The textbook explains how aX turns food into energy."
+    ],
+    "prison": [
+     "The prisoner paced back and forth inside his smallX.",
+     "She was locked in aX overnight after the protest.",
+     "The guard checked everyX before the evening count.",
+     "He spent three years in aX on the second floor.",
+     "The door of theX slammed shut with a loud clang.",
+     "They found a hidden tunnel beneath the oldX.",
+     "The inmate kept a few books in hisX.",
+     "A single bulb lit the coldX through the night.",
+     "The newX block opened at the state prison last month.",
+     "She wrote letters from herX every Sunday afternoon.",
+     "The escapee slipped out of theX through a loose window.",
+     "Two men shared the crampedX for nearly a decade.",
+     "The warden ordered a search of every occupiedX.",
+     "He scratched a calendar into the wall of hisX.",
+     "The old jail turned eachX into a small museum room.",
+     "Guards escorted the visitor past oneX after another."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "charge",
+   "families": {
+    "fee": [
+     "The hotel added aX for using the minibar.",
+     "There is noX for parking behind the building.",
+     "The bank applies a monthlyX to this type of account.",
+     "She was surprised by the extraX on her bill.",
+     "They waived theX because we arrived before noon.",
+     "A smallX covers delivery anywhere in the city.",
+     "The repair shop quoted a flatX for the inspection.",
+     "He disputed theX with the credit card company.",
+     "The airline added aX for the second checked bag.",
+     "Customers pay aX of five dollars for late returns.",
+     "The museum'sX includes access to all the exhibits.",
+     "We asked the waiter about the serviceX on the check.",
+     "The lawyer explained everyX listed on the invoice.",
+     "An additionalX applies if you pay after the deadline.",
+     "The landlord included a cleaningX in the lease.",
+     "They refunded theX after she canceled the reservation."
+    ],
+    "electricity": [
+     "The battery lost itsX after sitting in the cold garage.",
+     "A staticX built up on the sweater as she pulled it off.",
+     "The storm cloud carried an enormousX before the strike.",
+     "He measured theX flowing through the copper wire.",
+     "The device stores an electricX in a small capacitor.",
+     "Rubbing the balloon gives it a negativeX.",
+     "The sensor detects anyX that passes through the circuit.",
+     "A positiveX collected on the glass rod during the experiment.",
+     "The capacitor releases its storedX in a quick burst.",
+     "She calculated the totalX on the surface of the sphere.",
+     "The lightning moved a hugeX from cloud to ground.",
+     "An imbalance ofX makes the dust cling to the screen.",
+     "The engineer grounded the equipment to remove any strayX.",
+     "Each ion carries a smallX through the solution.",
+     "The old phone could not hold aX for more than an hour.",
+     "They used a meter to check theX on the battery."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "chest",
+   "families": {
+    "box": [
+     "The pirates buried aX full of gold coins on the island.",
+     "She opened the oldX and found her grandmother's letters inside.",
+     "He keeps his tools in a heavy woodenX in the garage.",
+     "The antiqueX had a brass lock but no key.",
+     "They stored the winter blankets in a cedarX.",
+     "A carvedX stood at the foot of the bed.",
+     "The children lifted the lid of the toyX.",
+     "We found aX of old photographs in the attic.",
+     "The mover wrapped theX in blankets before loading it.",
+     "She inherited a smallX filled with silver spoons.",
+     "The carpenter built aX with a secret drawer.",
+     "He dragged theX out from under the bed.",
+     "The museum displays aX that sailed on a whaling ship.",
+     "A leather strap held the lid of theX shut.",
+     "They kept the important papers in a fireproofX.",
+     "The sailor packed his belongings into a weatheredX."
+    ],
+    "body-part": [
+     "The doctor listened to hisX with a cold stethoscope.",
+     "She felt a sharp pain in herX while running.",
+     "He folded his arms across his broadX.",
+     "The cold air stung herX as she breathed deeply.",
+     "The tattoo covered most of his upperX.",
+     "He puffed out hisX and walked onto the stage.",
+     "The scan showed a small shadow on her leftX.",
+     "She pressed a warm towel against her soreX.",
+     "The medicine eased the tightness in hisX.",
+     "He took a deep breath until hisX expanded fully.",
+     "The weight fell forward and bruised hisX badly.",
+     "Her heart hammered inside herX during the speech.",
+     "The swimmer stretched his arms wide to open hisX.",
+     "A badge was pinned to theX of his uniform.",
+     "The cough seemed to come from deep in herX.",
+     "He wrapped a thick scarf around his neck andX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "chip",
+   "families": {
+    "silicon": [
+     "The new laptop runs on a fasterX than last year's model.",
+     "Engineers designed aX that uses half the power.",
+     "The factory makes thisX for phones around the world.",
+     "A tinyX controls every function of the smart watch.",
+     "She soldered theX onto the green circuit board.",
+     "The shortage of theX slowed car production worldwide.",
+     "ThisX processes images faster than any previous design.",
+     "He held theX carefully between tweezers under the magnifier.",
+     "The company announced aX with twice the memory.",
+     "Heat damaged theX and the computer stopped working.",
+     "The satellite carries aX hardened against radiation.",
+     "EachX is tested before it leaves the clean room.",
+     "The startup raised money to build a cheaperX.",
+     "A replacementX cost more than the old phone itself.",
+     "The engineer examined theX for flaws under bright light.",
+     "That game console owes its speed to a customX."
+    ],
+    "potato-snack": [
+     "She ate one lastX from the bottom of the bag.",
+     "He dipped theX into the salsa and crunched it loudly.",
+     "The toddler dropped aX on the floor and cried.",
+     "EachX in the bowl was sprinkled with sea salt.",
+     "She packed a sandwich and aX in his lunchbox.",
+     "The greasyX left crumbs all over the couch.",
+     "He reached for anotherX during the commercial break.",
+     "A singleX stuck between the cushions of the sofa.",
+     "The saltyX paired perfectly with the onion dip.",
+     "Crumbs from theX scattered across the picnic blanket.",
+     "He crumbled aX over the casserole before baking it.",
+     "The bag held one moreX at the very bottom.",
+     "A seagull stole theX right out of her hand.",
+     "He savored every crunchyX in the small paper tray.",
+     "The recipe called for crushing aX as the topping.",
+     "She heard theX snap between her teeth."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "club",
+   "families": {
+    "nightclub": [
+     "They danced at aX downtown until two in the morning.",
+     "TheX was so crowded that we could barely move.",
+     "A famous DJ performed at theX all weekend.",
+     "She waited in line outside theX for an hour.",
+     "The bouncer checked our IDs at the door of theX.",
+     "Loud music spilled out of theX onto the street.",
+     "He met his friends at aX near the harbor.",
+     "TheX collected a cover at the entrance after midnight.",
+     "They reserved a table at theX for her birthday.",
+     "The newX downtown has a rooftop dance floor.",
+     "She left theX early because the music was too loud.",
+     "A jazz singer performs at the littleX on the corner.",
+     "The police closed theX after a noise complaint.",
+     "We took a cab from the restaurant to theX.",
+     "TheX stays open late on holiday weekends.",
+     "He took a photo of the neon sign above theX."
+    ],
+    "golf-club": [
+     "He pulled aX from the bag and lined up his shot.",
+     "She chose a differentX for the short approach.",
+     "The golfer cleaned eachX after the rainy round.",
+     "He swung theX smoothly and sent the ball flying.",
+     "Her father gave her a newX for her birthday.",
+     "The caddy handed him aX on the final hole.",
+     "A good grip on theX improved her accuracy.",
+     "He bent the shaft of hisX on a hidden tree root.",
+     "She practiced her swing with a borrowedX at the range.",
+     "The shop sells aX for every type of shot.",
+     "He keeps his favoriteX wrapped in a leather cover.",
+     "The beginner gripped theX too tightly and sliced.",
+     "A heavierX helped him control the ball in wind.",
+     "She wiped the grass stains off theX with a towel.",
+     "The pro recommended a lighterX for her swing.",
+     "He left aX leaning against the cart after the ninth hole."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "coach",
+   "families": {
+    "bus": [
+     "TheX pulled into the station an hour behind schedule.",
+     "We boarded theX at dawn for the trip to the coast.",
+     "The passengers napped while theX rolled down the highway.",
+     "She bought a ticket for the expressX to the airport.",
+     "TheX stopped at a rest area so everyone could stretch.",
+     "He waved from the window as theX pulled away.",
+     "The tour group filled every seat on theX.",
+     "Air conditioning kept theX cool during the long ride.",
+     "The driver parked theX in front of the hotel.",
+     "We missed the lastX and had to call a taxi.",
+     "TheX swayed around the mountain curves all afternoon.",
+     "She stored her suitcase in the compartment under theX.",
+     "A double-deckerX took the students around the city.",
+     "TheX broke down twice on the way to the lake.",
+     "He prefers theX to the train because it is cheaper.",
+     "The driver announced each stop through the speakers on theX."
+    ],
+    "trainer": [
+     "TheX blew the whistle and ended practice early.",
+     "She thanked herX after winning the regional title.",
+     "TheX designed a new training plan for the team.",
+     "He argued with theX about the starting lineup.",
+     "TheX shouted encouragement from the sideline all game.",
+     "OurX reviews game footage with us every morning.",
+     "TheX pushed the athletes harder than anyone expected.",
+     "She hired aX to improve her marathon time.",
+     "TheX called a timeout to settle the players down.",
+     "He became the youngestX in the league's history.",
+     "TheX gave a short speech before the championship game.",
+     "Every player respected theX for his honesty.",
+     "TheX noticed her talent at a youth tournament.",
+     "They presented theX with a plaque at the banquet.",
+     "TheX diagrammed the play on a small whiteboard.",
+     "A goodX knows when to rest an injured player."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "date",
+   "families": {
+    "fruit": [
+     "She packed a handful of sweetX into her lunch bag.",
+     "The palm trees were heavy with ripeX this summer.",
+     "He bought stickyX from the market stall near the harbor.",
+     "We chopped someX and stirred them into the oatmeal.",
+     "The recipe calls for choppedX instead of sugar.",
+     "A singleX has a small pit hidden inside it.",
+     "The merchant sold us a box of plumpX at the bazaar.",
+     "She stuffed eachX with a piece of walnut.",
+     "The children loved the chewyX their grandmother brought home.",
+     "FreshX hang in clusters from the tall palms.",
+     "He ate a sweetX while waiting for the train.",
+     "The cake was sweetened only with mashedX and honey.",
+     "They served us tea with a plate of driedX.",
+     "The wrinkledX tasted like caramel straight from the tree.",
+     "She spit out the pit after eating the sweetX.",
+     "A bowl ofX sat on the table beside the almonds."
+    ],
+    "calendar": [
+     "Please circle theX of the meeting on your calendar.",
+     "What is theX of your next dentist appointment?",
+     "She wrote theX at the top of the letter.",
+     "TheX on the milk carton says it expires tomorrow.",
+     "He checked theX before signing the contract.",
+     "Our weddingX is printed on the invitation cards.",
+     "The historian could not determine the exactX of the battle.",
+     "Mark theX clearly on the form before you submit it.",
+     "The letter was sent without anyX on it.",
+     "She forgot theX of her own anniversary again.",
+     "The passport shows theX of issue on page two.",
+     "Can you verify theX and time of the interview?",
+     "TheX of the festival changes every year.",
+     "They finally agreed on aX for the big move.",
+     "The archaeologists estimated theX of the ancient coin.",
+     "Double-check theX before you book the flight."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "deck",
+   "families": {
+    "ship-floor": [
+     "The sailors scrubbed the woodenX of the old ship.",
+     "Waves crashed over theX during the violent storm.",
+     "He leaned on the railing while the ship'sX pitched below him.",
+     "The captain walked theX at sunrise every morning.",
+     "Passengers gathered on theX to watch the dolphins.",
+     "Ropes and crates were scattered across the slipperyX.",
+     "The crew secured every loose barrel on theX before dark.",
+     "She felt theX tilt beneath her feet as the ship turned.",
+     "Seagulls followed the boat, hoping for scraps from theX.",
+     "The old sailor slept in a hammock below theX.",
+     "The fishing boat'sX was covered in ice that morning.",
+     "A chair slid across theX as the wave hit.",
+     "They built a small cabin at the rear of theX.",
+     "The pirate paced theX and shouted orders at the crew.",
+     "Sunlight warmed the smooth planks of the mainX.",
+     "We drank coffee on theX as the ferry left the harbor."
+    ],
+    "cards": [
+     "She shuffled theX and dealt five cards to everyone.",
+     "The magician pulled the queen of hearts from theX.",
+     "He cut theX before starting the next round.",
+     "One card fell off theX and landed face up.",
+     "A brand-newX sat unopened beside the poker chips.",
+     "She spread theX wide and asked me to pick one.",
+     "The joker is missing from this worn oldX.",
+     "He counted the remaining cards and tapped theX twice.",
+     "The dealer slid theX across the green felt table.",
+     "Grandma keeps a wornX in her kitchen drawer for solitaire.",
+     "The aces were hiding at the bottom of theX.",
+     "He stacked theX neatly after the game ended.",
+     "She drew the top card from theX and smiled.",
+     "The children argued over who had shuffled theX last.",
+     "A completeX contains fifty-two cards plus two jokers.",
+     "He peeked at the bottom of theX while dealing."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "draft",
+   "families": {
+    "conscription": [
+     "The young man received hisX notice in the mail.",
+     "Thousands of soldiers were called up through theX that year.",
+     "He burned hisX card in front of the courthouse.",
+     "The government reinstated theX during the long war.",
+     "She protested against theX outside the army office.",
+     "His number came up in theX, so he reported for duty.",
+     "Many students marched against theX during the war years.",
+     "TheX took nearly every able-bodied man from the village.",
+     "He fled across the border to avoid theX.",
+     "The senator voted to end the militaryX forever.",
+     "Every eighteen-year-old had to register for theX.",
+     "TheX board reviewed his case and granted a deferment.",
+     "His grandfather was called into service through theX.",
+     "The war made theX unpopular with young families.",
+     "They debated bringing back theX on the evening news.",
+     "He checked theX list pinned on the town hall door."
+    ],
+    "preliminary-version": [
+     "She emailed the firstX of her novel to her editor.",
+     "The lawyer revised theX of the contract overnight.",
+     "He scribbled a roughX of the speech on napkins.",
+     "ThisX still needs a stronger opening paragraph.",
+     "The committee reviewed the secondX of the proposal.",
+     "I saved everyX of my essay on my laptop.",
+     "The teacher asked us to submit a finalX by Friday.",
+     "HerX was covered in red corrections and comments.",
+     "He deleted the oldX and started over from scratch.",
+     "The initialX of the report was too long.",
+     "They circulated a workingX before the official meeting.",
+     "She polished theX until every sentence sounded right.",
+     "The architect showed us the firstX of the floor plan.",
+     "My roughX became much shorter after careful editing.",
+     "The editor returned theX with notes in the margins.",
+     "He printed the latestX and read it aloud slowly."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "drill",
+   "families": {
+    "tool": [
+     "He grabbed the powerX to hang the bookshelf.",
+     "The dentist'sX made a high-pitched whining sound.",
+     "She bought a cordlessX for her workshop projects.",
+     "The battery on myX died halfway through the job.",
+     "He used a sharpX to bore holes in the wall.",
+     "The carpenter reached for theX on the workbench.",
+     "A loudX echoed from the construction site next door.",
+     "She tightened the bit before switching on theX.",
+     "The mechanic kept theX charged in the garage.",
+     "He wore goggles while operating the heavyX.",
+     "TheX slipped and scratched the wooden cabinet door.",
+     "We heard the neighbor'sX buzzing all Sunday morning.",
+     "She mounted the new shelf using a borrowedX.",
+     "The old handX still works better than the electric one.",
+     "He carefully guided theX through the thick metal plate.",
+     "The toolbox held a hammer, a wrench, and a smallX."
+    ],
+    "exercise": [
+     "The school held a fireX on Tuesday morning.",
+     "Soldiers practiced the same marchingX until sunset.",
+     "The coach ran a passingX at soccer practice.",
+     "Everyone evacuated the building calmly during the emergencyX.",
+     "The piano teacher assigned a fingerX for homework.",
+     "The sergeant shouted commands during the morningX.",
+     "Our class practiced a tornadoX in the hallway.",
+     "The team repeated the defensiveX for an hour.",
+     "She led the students through a grammarX on verbs.",
+     "The lifeguards ran a rescueX at the pool.",
+     "Recruits learned theX during their first week of training.",
+     "The fire department scheduled a safetyX for the staff.",
+     "He demonstrated the dribblingX for the younger players.",
+     "The choir warmed up with a breathingX before rehearsal.",
+     "An earthquakeX taught the children where to hide.",
+     "The swimmers groaned when the coach announced anotherX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "duck",
+   "families": {
+    "animal": [
+     "A brownX paddled across the quiet pond at dawn.",
+     "The children tossed bread crumbs to the wildX by the shore.",
+     "TheX quacked loudly and flapped its wings.",
+     "A motherX led her fluffy babies across the path.",
+     "We watched aX dive under the water for food.",
+     "The hunter's dog retrieved theX from the reeds.",
+     "A whiteX waddled across the farmyard toward the pond.",
+     "TheX shook water off its glossy green feathers.",
+     "She photographed a wildX nesting near the creek.",
+     "The old man feeds the sameX every morning.",
+     "AX landed gracefully on the frozen lake.",
+     "The farm'sX laid an egg in the hayloft.",
+     "We heard aX quacking somewhere in the tall grass.",
+     "TheX flapped twice and settled back onto the water.",
+     "His boots scared aX out of the marsh.",
+     "The park ranger asked visitors not to chase theX."
+    ],
+    "avoid-verb": [
+     "She had toX to avoid the low branch.",
+     "He tried toX when the snowball flew toward him.",
+     "The boxer learned toX every punch thrown at him.",
+     "You shouldX before you hit your head on the beam.",
+     "She managed toX behind the counter before he saw her.",
+     "I saw himX quickly into the alley to hide.",
+     "The player had toX under the swinging rope.",
+     "He didn'tX fast enough, and the ball struck his head.",
+     "She told me toX as the frisbee sailed overhead.",
+     "The mayor managed toX the angry reporters outside city hall.",
+     "We had toX low when entering the old cave.",
+     "Everyone had toX when the sprinkler swung toward us.",
+     "He forgot toX and bumped his forehead on the sign.",
+     "She watched the pigeonX under the parked truck.",
+     "The tall man had toX through every doorway.",
+     "I told him toX, but the wave soaked him anyway."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "fan",
+   "families": {
+    "device": [
+     "She turned on the ceilingX because the room was stuffy.",
+     "The old deskX rattled every time it spun.",
+     "He pointed theX at his face to cool down.",
+     "We bought a newX before the summer heat arrived.",
+     "TheX hummed softly beside the open window.",
+     "A brokenX gathered dust in the garage corner.",
+     "She cleaned the blades of the kitchenX yesterday.",
+     "The electricX barely moved the thick hot air.",
+     "He repaired the atticX with a screwdriver and patience.",
+     "A smallX kept the server room from overheating.",
+     "The baby slept better with theX running quietly.",
+     "They installed a ceilingX above the dining table.",
+     "TheX blew papers off the desk all afternoon.",
+     "She switched theX to its highest setting at noon.",
+     "A battery-poweredX saved us during the power outage.",
+     "The metalX in the workshop rattled but still worked."
+    ],
+    "admirer": [
+     "The singer signed an autograph for a youngX.",
+     "He has been a loyalX of the team since childhood.",
+     "A screamingX ran onto the stage during the concert.",
+     "She is the biggestX of that mystery writer.",
+     "The actor stopped to take a photo with everyX.",
+     "One devotedX waited outside the theater all night.",
+     "The band's biggestX knew every lyric by heart.",
+     "AX mailed a handmade gift to the famous pianist.",
+     "The movie star waved at eachX behind the barrier.",
+     "He became aX of the show after one episode.",
+     "The athlete hugged a cryingX at the stadium gate.",
+     "She writes letters to everyX in the club.",
+     "A lifelongX tattooed the team's logo on his arm.",
+     "The author thanked everyX at the book signing.",
+     "An excitedX asked the drummer for his drumstick.",
+     "The youngX wore the same jersey as his hero."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "file",
+   "families": {
+    "folder": [
+     "She pulled theX labeled taxes from the drawer.",
+     "He slipped the contract into a manilaX on his desk.",
+     "The clerk handed me a thickX of medical records.",
+     "A blueX held all the receipts from last year.",
+     "She organized eachX by color in the cabinet.",
+     "The lawyer opened theX and reviewed the photographs.",
+     "He stuffed the reports back into the hangingX.",
+     "A wornX containing old letters sat on the shelf.",
+     "The assistant labeled a newX for the client.",
+     "She carried theX into the meeting room under her arm.",
+     "The detective spread theX across his desk.",
+     "Papers spilled out of the overstuffedX onto the floor.",
+     "He found the missing invoice inside the wrongX.",
+     "The receptionist returned theX to the top drawer.",
+     "A yellowX on her desk held the travel documents.",
+     "We archived the completed projectX in the storage room."
+    ],
+    "metal-tool": [
+     "He smoothed the rough edge with a metalX.",
+     "The jeweler used a tinyX on the silver ring.",
+     "She ran theX across her broken fingernail.",
+     "TheX scraped loudly against the steel rod.",
+     "He bought a newX to sharpen the garden shears.",
+     "The locksmith shaped the key with a fineX.",
+     "Rust flakes fell as theX moved back and forth.",
+     "She held theX at an angle against the blade.",
+     "The machinist reached for the flatX on the rack.",
+     "A coarseX removed the burrs from the cut pipe.",
+     "He cleaned the grooves of theX with a wire brush.",
+     "The oldX had a wooden handle worn smooth by hands.",
+     "She leveled the shelf's bracket using a smallX.",
+     "The blacksmith kept a sharpX beside the anvil.",
+     "The student practiced with theX in shop class.",
+     "Metal shavings covered the bench around theX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "firm",
+   "families": {
+    "company": [
+     "She joined a lawX right after graduation.",
+     "TheX hired twenty new engineers this spring.",
+     "He founded a small accountingX with two friends.",
+     "The advertisingX moved its office downtown last month.",
+     "A consultingX reviewed the company's safety policies.",
+     "TheX announced record profits at the annual meeting.",
+     "She made partner at theX within six years.",
+     "The architectureX designed the new city library.",
+     "HisX handles mergers and acquisitions for large banks.",
+     "The oldX closed its doors after forty years.",
+     "A rivalX offered him a much higher salary.",
+     "The logo of theX appears on every document they send.",
+     "She left theX to start her own practice.",
+     "The brokerageX manages billions in retirement funds.",
+     "Interns at theX work long hours during tax season.",
+     "TheX sponsored a scholarship for local students."
+    ],
+    "hard-adjective": [
+     "The mattress feltX against her aching back.",
+     "Check that the ground isX before pitching the tent.",
+     "The ripe avocado should be slightlyX to the touch.",
+     "He pressed his thumb into theX clay.",
+     "The doctor said the muscle should feelX, not soft.",
+     "She prefers aX cushion rather than a squishy one.",
+     "The ground wasX after the long dry summer.",
+     "His handshake was brief but pleasantlyX, she remarked.",
+     "The cheese staysX when kept in the cold cellar.",
+     "The teacher kept aX grip on the boy's hand.",
+     "Snow crunched under our boots on theX path.",
+     "The athlete's legs were lean andX from training.",
+     "Press the soil until it feelsX around the roots.",
+     "The sofa'sX cushions support his back better.",
+     "The cake should stayX in the middle, not runny.",
+     "The bed at the hotel was surprisinglyX and comfortable."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "glass",
+   "families": {
+    "material": [
+     "The window in the chapel was made of coloredX.",
+     "A shard ofX glittered on the sidewalk.",
+     "The vase is blownX from a local studio.",
+     "He cut his finger on a piece of brokenX.",
+     "Sunlight streamed through the stainedX above the door.",
+     "The tabletop was a single sheet of temperedX.",
+     "She wiped the smudges off theX with a cloth.",
+     "The greenhouse roof is made of clearX panels.",
+     "A bullet cracked theX of the old storefront.",
+     "The artist meltsX in a very hot furnace.",
+     "Frost formed on theX during the cold night.",
+     "The museum displays ancientX from the Roman era.",
+     "The glazier measured theX before cutting the pane.",
+     "The windshield is laminatedX that resists shattering.",
+     "Rain slid down theX in thin silver lines.",
+     "They replaced the crackedX in the picture frame."
+    ],
+    "drinking-glass": [
+     "She poured cold milk into a tallX.",
+     "He raised hisX and made a toast to the couple.",
+     "The waiter filled everyX at the long table.",
+     "AX of orange juice sat beside her plate.",
+     "She dropped theX, and juice splashed across the floor.",
+     "He drank a wholeX of water after the run.",
+     "The dishwasher chipped the rim of my favoriteX.",
+     "She set the emptyX on the counter beside the sink.",
+     "Ice cubes clinked inside the sweatingX of lemonade.",
+     "He washed theX and dried it with a towel.",
+     "A crystalX caught the candlelight at dinner.",
+     "The toddler reached for theX of juice.",
+     "She sipped the wine slowly from the delicateX.",
+     "He bought aX engraved with a small rose.",
+     "TheX slipped from her wet hand and broke.",
+     "A frostedX of beer rested on the coaster."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "grain",
+   "families": {
+    "wheat": [
+     "The farmer loaded sacks ofX onto the truck.",
+     "A singleX of wheat fell from the stalk.",
+     "The silo stores tons ofX through the winter.",
+     "Rats got into theX stored in the barn.",
+     "The mill grindsX into flour every morning.",
+     "Prices forX rose after the poor harvest.",
+     "The combine cut and threshed theX in one pass.",
+     "She scattered a handful ofX for the chickens.",
+     "The ship carried a cargo ofX across the ocean.",
+     "Rain ruined theX before it could be harvested.",
+     "He inspected the freshly harvestedX for signs of mold.",
+     "Golden fields ofX stretched to the horizon.",
+     "The bakery buysX from farms in the valley.",
+     "Weevils had infested the bag ofX in the pantry.",
+     "The elevator liftsX to the top of the silo.",
+     "Birds picked at the spilledX along the rail tracks."
+    ],
+    "wood-grain": [
+     "TheX of the oak tabletop ran lengthwise down the middle.",
+     "He sanded the board in the direction of theX.",
+     "The carpenter admired theX of the walnut plank.",
+     "Varnish brought out the richX of the pine.",
+     "She cut across theX, and the wood splintered.",
+     "TheX in this maple looks like rippling water.",
+     "He followed theX with the plane to smooth it.",
+     "The darkX of the door matched the old beams.",
+     "Oil deepened theX on the cherry cabinet.",
+     "You can see theX clearly through the light stain.",
+     "The luthier chose spruce with a tight, evenX.",
+     "Cracks had opened along theX of the beam.",
+     "She ran her fingers along theX of the carving.",
+     "The panel'sX swirled around a single dark knot.",
+     "He matched theX of the patch to the original floor.",
+     "FineX makes this cedar easy to carve."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "gum",
+   "families": {
+    "chewing-gum": [
+     "She blew a huge pink bubble with herX.",
+     "He stuck his chewedX under the desk in class.",
+     "The teacher told the boy to spit out hisX.",
+     "MintX kept her awake during the long drive.",
+     "He bought a pack ofX at the gas station.",
+     "She snapped herX loudly during the quiet movie.",
+     "TheX lost its flavor after five minutes.",
+     "Someone left stickyX on the wooden park bench.",
+     "He scraped theX off his shoe with a stick.",
+     "Sugar-freeX helps her avoid snacking between meals.",
+     "The machine dispensed a ball ofX for a penny.",
+     "She offered me a piece ofX before the interview.",
+     "The foil wrapper stuck to theX in his pocket.",
+     "He chewed theX nervously while waiting for results.",
+     "A wad ofX clogged the drinking fountain drain.",
+     "She hid theX in her cheek during roll call."
+    ],
+    "mouth-tissue": [
+     "The dentist said her upperX looked slightly swollen.",
+     "HisX bled slightly after he brushed too hard.",
+     "The infection started at theX near the wisdom tooth.",
+     "She massaged the soreX with a clean finger.",
+     "TheX around the molar had become inflamed.",
+     "Daily flossing keeps theX healthy and pink.",
+     "The baby cried because theX was tender.",
+     "A cut on theX can heal very quickly.",
+     "The toothpaste is supposed to strengthen theX.",
+     "He felt a sore spot on theX behind the tooth.",
+     "The hygienist checked theX for signs of disease.",
+     "Smoking had damaged theX over many years.",
+     "The teething ring soothed the baby's irritatedX.",
+     "She rinsed with salt water to calm theX.",
+     "The surgeon grafted tissue onto the recedingX.",
+     "An abscess formed on theX near the root."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "horn",
+   "families": {
+    "animal-horn": [
+     "The bull lowered itsX and charged at the fence.",
+     "The ram'sX curled into a tight spiral shape.",
+     "The goat'sX got caught in the wire fence.",
+     "Hunters once used aX to carry gunpowder.",
+     "The rhino'sX is made of keratin, not bone.",
+     "OneX of the steer pointed slightly upward.",
+     "The antelope'sX gleamed in the afternoon sun.",
+     "He found a brokenX half-buried on the prairie.",
+     "The museum displayed aX from an extinct buffalo.",
+     "The warrior's helmet had a curvedX on each side.",
+     "The bull's leftX was longer than the right.",
+     "She carved a small drinking cup from an oxX.",
+     "The matador dodged the sharpX by mere inches.",
+     "The steer'sX could span more than six feet.",
+     "The medicine shop sold powderedX as a remedy.",
+     "The bull pawed the ground and shook itsX."
+    ],
+    "car-horn": [
+     "The driver honked theX at the slow truck.",
+     "A taxi'sX blared behind us at the light.",
+     "She pressed theX when the car ahead rolled backward.",
+     "The angryX of a truck woke the baby.",
+     "He tapped theX lightly to greet his neighbor.",
+     "TheX got stuck and blared for a full minute.",
+     "Traffic noise drowned out theX of the small car.",
+     "She slammed theX as the cyclist cut in front.",
+     "The mechanic fixed the brokenX in an hour.",
+     "A loudX echoed through the tunnel behind us.",
+     "He jumped when theX blared right behind him.",
+     "The bus driver leaned on theX in frustration.",
+     "We heard aX blare from the parking garage.",
+     "The delivery van'sX startled the sleeping dog.",
+     "She gave theX two short beeps at the gate.",
+     "The old car'sX sounded wheezy and faint."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "iron",
+   "families": {
+    "metal": [
+     "The gate was made of heavy blackX.",
+     "Rust slowly ate through the oldX railing.",
+     "He bent theX bar with a long lever.",
+     "The bridge'sX beams were riveted together by hand.",
+     "The blacksmith hammered the glowingX into shape.",
+     "They minedX in the hills for a century.",
+     "The stove was cast from solidX long ago.",
+     "ScrapX prices dropped at the yard this week.",
+     "TheX chain clanked against the stone wall.",
+     "She painted theX fence to stop the rust.",
+     "The museum displayedX tools from the old fort.",
+     "The anvil and the hammer were both solidX.",
+     "Welders joined theX plates of the ship's hull.",
+     "TheX ore turned the river water orange.",
+     "He struck the coldX with all his strength.",
+     "A piece ofX rusts quickly when left in the rain."
+    ],
+    "appliance": [
+     "She plugged in theX to press her shirt.",
+     "TheX hissed steam onto the wrinkled blouse.",
+     "He left theX on and scorched the board.",
+     "She filled theX with water for the steam setting.",
+     "The hotel room had a smallX in the closet.",
+     "He ran theX slowly over the wrinkled collar twice.",
+     "TheX glided smoothly across the linen tablecloth.",
+     "She set theX upright before answering the phone.",
+     "A travelX takes up little space in a suitcase.",
+     "The cord of theX tangled around the chair leg.",
+     "He forgot to unplug theX after finishing the laundry.",
+     "TheX left a shiny mark on his dark pants.",
+     "She bought a newX with an automatic shutoff.",
+     "The oldX spat brown water onto the clean shirt.",
+     "He warmed theX before pressing the silk scarf.",
+     "TheX sat cooling on the padded board by the window."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "jam",
+   "families": {
+    "fruit-preserve": [
+     "She spread strawberryX on her morning toast.",
+     "TheX bubbled on the stove for an hour.",
+     "He madeX from berries picked behind the house.",
+     "A jar of homemade apricotX sat in the pantry.",
+     "TheX set nicely after it cooled overnight.",
+     "She sealed each jar ofX with a wax lid.",
+     "The sweetX dripped from the spoon onto his sleeve.",
+     "Grandma's peachX won a ribbon at the fair.",
+     "He tasted theX and decided to add more sugar.",
+     "TheX stained the white tablecloth bright red.",
+     "They sold jars ofX at the farmers market.",
+     "She skimmed the foam off the simmeringX.",
+     "The recipe usesX instead of frosting between layers.",
+     "A spoonful of raspberryX sweetened the plain yogurt.",
+     "TheX burned because nobody stirred the pot.",
+     "He gave neighbors jars ofX for the holidays."
+    ],
+    "traffic-jam": [
+     "We sat in aX on the highway for two hours.",
+     "TheX stretched back for miles past the exit.",
+     "An accident caused a hugeX near the bridge.",
+     "She arrived an hour late because of aX downtown.",
+     "The taxi inched forward through theX on the avenue.",
+     "Radio alerts warned drivers about theX ahead.",
+     "He honked uselessly at theX in front of him.",
+     "TheX finally cleared once the tow truck left.",
+     "Morning commuters crawled through the usualX at the tunnel.",
+     "A stalled bus created aX during rush hour.",
+     "We avoided theX by taking the back roads.",
+     "TheX grew worse as more cars joined the freeway.",
+     "She read a whole chapter while stuck in theX.",
+     "The highway turned into aX after the concert.",
+     "He took the exit to escape theX on the interstate.",
+     "AX formed where the lanes merged into one."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "kid",
+   "families": {
+    "child": [
+     "TheX rode her new bike around the block twice.",
+     "EveryX in the class brought a snack today.",
+     "TheX hid behind the couch during the storm.",
+     "She walked theX to school before going to work.",
+     "TheX spilled juice all over the couch.",
+     "A tiredX fell asleep in the back seat.",
+     "TheX begged for one more story before bedtime.",
+     "He taught theX how to throw a baseball.",
+     "TheX drew a picture of her whole family.",
+     "AX waved at us from the school bus window.",
+     "TheX lost a tooth at dinner last night.",
+     "She helped theX tie his shoes this morning.",
+     "The birthdayX blew out all ten candles at once.",
+     "TheX built a fort out of blankets and chairs.",
+     "We heard aX laughing in the yard next door.",
+     "TheX packed her own lunch for the trip."
+    ],
+    "goat": [
+     "TheX nursed from its mother in the barn.",
+     "A newbornX wobbled across the barn on thin legs.",
+     "The farmer bottle-fed the orphanedX twice every day.",
+     "TheX bleated loudly when it lost sight of the herd.",
+     "She watched theX leap onto a hay bale and nibble the straw.",
+     "TheX nibbled playfully at the visitor's coat sleeve.",
+     "A spottedX was born in the spring pasture.",
+     "The children petted theX at the county fair.",
+     "TheX butted heads with its brother in the pen.",
+     "He carried the squirmingX back to its pen.",
+     "The mother goat licked theX clean after birth.",
+     "TheX hopped the low fence and grazed in the clover.",
+     "AX tugged at the rope tied to its collar.",
+     "The herd's youngestX stayed close to its mother.",
+     "She milked the doe while theX waited nearby.",
+     "TheX curled up in the straw for a nap."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "leaf",
+   "families": {
+    "plant": [
+     "A single greenX fluttered down from the tall oak tree.",
+     "The caterpillar chewed a large hole through theX.",
+     "EveryX on the maple turns bright red each fall.",
+     "She pressed a delicateX between two sheets of wax paper.",
+     "The gardener swept a dry brownX off the front porch.",
+     "Bright sunshine passed through the thinX overhead.",
+     "A tiny frog was hiding underneath a broad wetX.",
+     "The wind carried one yellowX across the empty parking lot.",
+     "EachX on this vine has five pointed lobes.",
+     "He tucked the fallenX into the pages of his diary.",
+     "The plant pushed out a freshX after the spring rain.",
+     "Ants marched in a line across a fallenX.",
+     "The edges of theX curled and turned crisp in the heat.",
+     "We watched a mapleX spin slowly toward the sidewalk.",
+     "A greenX landed softly on the surface of the pond.",
+     "The botanist sketched the veins of a singleX."
+    ],
+    "page": [
+     "She turned theX and kept reading in bed.",
+     "He dog-eared theX so he could find his place.",
+     "A looseX slipped out of the old binder.",
+     "The printer jammed and crumpled theX into a ball.",
+     "I scribbled a reminder in the margin of theX.",
+     "She tore theX out of her sketchbook carefully.",
+     "The wind flipped eachX of the magazine on the table.",
+     "He bookmarked theX before closing the heavy dictionary.",
+     "OneX of the contract was missing a signature.",
+     "The child ripped aX from the coloring book.",
+     "Coffee stains covered half theX in my journal.",
+     "She smoothed the wrinkledX flat with her hand.",
+     "He skimmed theX quickly right before the meeting.",
+     "The librarian repaired the tornX with clear tape.",
+     "A pressed flower lay hidden between oneX and the next.",
+     "He numbered eachX of the manuscript in blue ink."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "letter",
+   "families": {
+    "alphabet": [
+     "The teacher wrote a capitalX on the whiteboard.",
+     "EachX in the alphabet song gets its own turn.",
+     "Her last name begins with a silentX.",
+     "The child traced theX carefully with a fat crayon.",
+     "WhichX comes before the last one in the alphabet?",
+     "He carved the firstX of his name into the desk.",
+     "The puzzle asked us to guess the missingX.",
+     "She dotted theX with a tiny purple heart.",
+     "A lowercaseX looks different from its uppercase twin.",
+     "The neon sign flickered because oneX had burned out.",
+     "He practiced writing eachX in cursive after school.",
+     "The lastX of the alphabet is her favorite to write.",
+     "She embroidered the firstX of her name onto the pillowcase.",
+     "The kindergartener sang everyX in the right order.",
+     "OneX on the keyboard stopped working last week.",
+     "He guessed the hiddenX and solved the word puzzle."
+    ],
+    "mail": [
+     "She sealed theX with a strip of clear tape.",
+     "The mail carrier dropped aX through the front slot.",
+     "He wrote her a longX from basic training.",
+     "TheX arrived three days late and rather damp.",
+     "She slipped a photo inside theX before mailing it.",
+     "He opened theX with a small silver knife.",
+     "A handwrittenX sat waiting on the kitchen counter.",
+     "The stamp on theX showed a sailing ship.",
+     "She reread his finalX beside the fireplace.",
+     "He addressed theX carefully in blue ink.",
+     "TheX got soaked when the mailbox lid broke.",
+     "She tucked theX into her coat pocket.",
+     "A cream-colored envelope held theX and two tickets.",
+     "He mailed theX without a return address.",
+     "The rejectionX was only one paragraph long.",
+     "She found an unopenedX behind the hallway radiator."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "light",
+   "families": {
+    "lamp": [
+     "She switched on theX beside her bed.",
+     "TheX in the hallway flickered and then died.",
+     "He changed the bulb when theX went dim.",
+     "A warmX glowed above the kitchen table.",
+     "The porchX attracted moths all summer long.",
+     "She shaded her eyes from the harshX overhead.",
+     "He installed a motion-sensorX above the garage door.",
+     "The streetX cast long shadows on the wet pavement.",
+     "We ate dinner under a single hangingX.",
+     "The dentist angled theX toward the chair.",
+     "A readingX clipped onto the side of the bunk.",
+     "TheX buzzed softly and hurt her tired eyes.",
+     "He turned off everyX before closing the shop.",
+     "Evening came early, so she reached for theX.",
+     "The campingX ran on two small batteries.",
+     "A stained-glassX hung above the pool table."
+    ],
+    "not-heavy": [
+     "The cardboard box was surprisinglyX when I lifted it.",
+     "This jacket isX enough to pack for any trip.",
+     "The empty suitcase feltX in her tired hand.",
+     "He carried theX basket of laundry upstairs easily.",
+     "The aluminum frame keeps the bikeX and fast.",
+     "My backpack feltX after I returned the library books.",
+     "The tent isX enough for one person to carry.",
+     "She prefersX luggage on long overseas trips.",
+     "The package was soX that it nearly blew away.",
+     "These hiking boots feelX on my feet all day.",
+     "The baby grew heavier, no longerX in his arms.",
+     "The hollow chair stayedX and easy to move.",
+     "The feather pillow stayedX even after years of use.",
+     "The laptop feltX compared with her old computer.",
+     "The grocery bag felt tooX to hold much food.",
+     "Even loaded, the duffel stayedX on his shoulder."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "lime",
+   "families": {
+    "fruit": [
+     "She squeezed a freshX into the glass of iced tea.",
+     "The recipe calls for the juice of oneX.",
+     "He garnished the tacos with a wedge ofX.",
+     "A ripeX rolled off the counter onto the floor.",
+     "The bartender dropped a slice ofX into the drink.",
+     "She zested theX directly over the mixing bowl.",
+     "The pie filling tasted tart because of theX.",
+     "He picked a greenX from the tree in the backyard.",
+     "The grocer stacked eachX in a neat green pyramid.",
+     "She cut theX in half and smelled the citrus.",
+     "A splash ofX brightened the grilled fish.",
+     "The guacamole needs another generous squeeze of freshX.",
+     "He twisted a curl ofX peel over the cocktail.",
+     "She rubbed the cutting board with half aX.",
+     "The shrimp marinated inX juice for an hour.",
+     "He bit into theX and winced at the sourness."
+    ],
+    "calcium-chemical": [
+     "The farmer spreadX across the acidic field in spring.",
+     "Workers mixed sand, water, andX to make the mortar.",
+     "A layer ofX whitewash brightened the old barn walls.",
+     "The gardener addedX to raise the soil's pH.",
+     "They burned crushed shells in the kiln to produceX.",
+     "The mason stirredX into the plaster mixture slowly.",
+     "Bags of powderedX were stacked beside the cement shed.",
+     "The crew treated the damp cellar walls withX.",
+     "FineX dust irritated his eyes during the demolition.",
+     "The laboratory keeps a jar ofX near the acid cabinet.",
+     "Farmers once usedX to sweeten their pasture soil.",
+     "The white powder in the bucket turned out to beX.",
+     "He bought fifty pounds ofX for the vegetable garden.",
+     "The tanner soaked the hides in a vat ofX.",
+     "AddingX helped neutralize the acidic pond water.",
+     "The old outhouse pit was treated with a shovelful ofX."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "lock",
+   "families": {
+    "security": [
+     "She turned the key in theX twice.",
+     "He installed a deadboltX on the apartment door.",
+     "The oldX rusted shut after years of rain.",
+     "A thief picked theX with a bent hairpin.",
+     "She forgot the combination to her gymX.",
+     "The bikeX snapped when he tried to force it.",
+     "He pressed his thumb against the smartX.",
+     "TheX on the diary had a tiny heart-shaped key.",
+     "She double-checked theX before leaving for vacation.",
+     "The repairman replaced the brokenX within an hour.",
+     "A heavyX hung from the warehouse gate chain.",
+     "He heard theX click shut behind him.",
+     "The hotel roomX beeped when she tapped her card.",
+     "She spun the dial on theX three times.",
+     "The suitcaseX broke open during the trip.",
+     "He oiled the squeakyX on the garden shed."
+    ],
+    "canal-lock": [
+     "The barge waited for theX to fill with water.",
+     "A keeper opened the gates of theX at dawn.",
+     "The tour boat rose slowly as theX filled with water.",
+     "They navigated the narrowX between the two river levels.",
+     "The canalX lifted our vessel nearly twenty feet.",
+     "Water rushed out of theX when the gates opened.",
+     "The old stoneX has served barges for a century.",
+     "We watched a sailboat enter theX downstream.",
+     "TheX operator signaled the captain with a green flag.",
+     "Two tugboats guided the freighter into theX.",
+     "The canal authority repaired the leakingX last winter.",
+     "Our kayak was lowered gently inside theX.",
+     "The gates of theX groaned against the current.",
+     "EachX on the canal raised boats a little higher.",
+     "The narrowboat spent an hour inside theX.",
+     "They photographed the historicX from the towpath bridge."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "log",
+   "families": {
+    "wood": [
+     "He split theX with a single swing of the axe.",
+     "A mossyX lay across the forest trail.",
+     "We sat on a fallenX and ate our sandwiches.",
+     "The beaver gnawed through the base of theX.",
+     "She stacked anotherX on the crackling fire.",
+     "The sawmill turned eachX into smooth pine boards.",
+     "A hollowX sheltered a family of rabbits.",
+     "He rolled the heavyX onto the trailer bed.",
+     "TheX floated downstream and lodged against the bridge.",
+     "Mushrooms sprouted along the side of the rottingX.",
+     "The lumberjack marked eachX with red paint.",
+     "She rested her foot on theX while tying her boot.",
+     "The campfire needed one moreX before bedtime.",
+     "Termites had tunneled deep through the dampX.",
+     "He carved his initials into the birchX.",
+     "The truck hauled everyX to the lumber yard."
+    ],
+    "record": [
+     "The captain entered the storm's path in the ship'sX.",
+     "She updated the maintenanceX after every inspection.",
+     "He jotted each workout into his trainingX.",
+     "The nurse checked the patient'sX before giving medication.",
+     "Every phone call was recorded in the officeX.",
+     "The pilot filled in theX after every landing.",
+     "The system flagged an error in the serverX.",
+     "She reviewed the visitorX at the front desk.",
+     "The diver recorded depth and time in hisX.",
+     "An auditor scanned the expenseX for irregularities.",
+     "The website keeps aX of every failed sign-in attempt.",
+     "He flipped through the mileageX before tax season.",
+     "The guard signed theX at the start of each shift.",
+     "Temperature readings went into the greenhouseX twice daily.",
+     "The coach studied the gameX to plan practice.",
+     "Her sleepX showed she woke up four times nightly."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "match",
+   "families": {
+    "fire-stick": [
+     "He struck aX and touched it to the candles.",
+     "TheX flared brightly and then burned her fingers.",
+     "She cupped theX against the wind with both hands.",
+     "A single dampX refused to catch fire.",
+     "He shook theX to put out the flame.",
+     "The box held only oneX left inside.",
+     "She started the gas stove with a longX.",
+     "The scout rubbed theX along the rough strip.",
+     "He touched theX to the corner of the newspaper.",
+     "A sulfur smell lingered after theX went out.",
+     "She dropped the spentX into the ashtray.",
+     "The wind blew out theX before he could shelter it.",
+     "He kept a waterproofX in his survival kit.",
+     "The child was told never to play with aX.",
+     "She warmed her hands over the tinyX flame.",
+     "The fireplace would not start without a dryX."
+    ],
+    "game": [
+     "The soccerX ended in a scoreless tie.",
+     "She scored two goals during the championshipX.",
+     "The referee blew the whistle to start theX.",
+     "Rain delayed the tennisX until late afternoon.",
+     "The crowd cheered loudly throughout the boxingX.",
+     "He watched the entireX from the front row.",
+     "The chessX lasted nearly five tense hours.",
+     "Our team won theX with a last-minute goal.",
+     "The coach shook hands after theX was over.",
+     "She trained for months before the qualifyingX.",
+     "The broadcast replayed the best moment of theX.",
+     "Tickets for the finalX sold out within hours.",
+     "The injured striker left theX before halftime.",
+     "They celebrated the victory long after theX ended.",
+     "The wrestler pinned his opponent and won theX.",
+     "A scout attended theX to watch the young pitcher."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "mine",
+   "families": {
+    "coal-mine": [
+     "The workers descended into theX before sunrise.",
+     "Coal was hauled out of theX by rail.",
+     "The town grew up around the old copperX.",
+     "A cave-in trapped twelve workers inside theX.",
+     "The company shut theX after the ore ran out.",
+     "Canaries once warned of gas deep inside theX.",
+     "TheX employed half the men in the valley.",
+     "Tours now run through the abandoned silverX.",
+     "The elevator cage rattled down theX shaft.",
+     "Dust covered every surface near theX entrance.",
+     "His grandfather spent thirty years working in theX.",
+     "The inspector ordered better ventilation for theX.",
+     "Water flooded the lower tunnels of theX.",
+     "A headlamp guided her through the darkX.",
+     "The strike closed everyX in the county.",
+     "They drilled a new tunnel beside the exhaustedX."
+    ],
+    "landmine": [
+     "The soldier stepped carefully around the buriedX.",
+     "A metal detector swept the field for any hiddenX.",
+     "TheX exploded when the truck rolled over it.",
+     "Combat engineers cleared the road of everyX.",
+     "The dog was trained to sniff out a buriedX.",
+     "Warning signs marked the field as containing aX.",
+     "The treaty banned the use of the anti-personnelX.",
+     "He lost his leg to aX during the war.",
+     "The clearance team defused theX one by one.",
+     "A hiddenX lay inches beneath the sandy path.",
+     "The villagers reported aX near the irrigation ditch.",
+     "The team prodded the soil gently while searching for eachX.",
+     "The blast from theX shattered every window nearby.",
+     "She photographed the rustedX for the museum exhibit.",
+     "The old battlefield still hid a liveX underground.",
+     "Troops marked the cleared lane around eachX with tape."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "mint",
+   "families": {
+    "herb": [
+     "She steeped freshX sprigs in the hot water.",
+     "The mojito needs a handful of crushedX.",
+     "He plantedX beside the tomatoes in the garden.",
+     "A sprig ofX garnished the bowl of fresh berries.",
+     "The lamb was served with a sweetX jelly.",
+     "She chewed a sprig ofX to freshen her breath.",
+     "The garden smelled ofX after the rain.",
+     "He chopped theX finely for the yogurt sauce.",
+     "The tea blended chamomile with a little driedX.",
+     "WildX spread quickly along the shady creek bank.",
+     "She rubbed theX between her fingers to release the oils.",
+     "The salad called for cucumber, feta, and tornX.",
+     "He dried bunches ofX upside down in the pantry.",
+     "The herbal toothpaste was flavored with coolX extract.",
+     "A pot ofX grew on her sunny kitchen windowsill.",
+     "She bought a bunch ofX at the weekend market."
+    ],
+    "coin-factory": [
+     "TheX produces every quarter used in the country.",
+     "New coins rolled off the presses at theX.",
+     "The tour guide explained how theX stamps pennies.",
+     "Security at theX is tighter than at most banks.",
+     "A small mark shows whichX struck the coin.",
+     "TheX recalled the batch of misprinted dollar coins.",
+     "He toured theX and watched blanks become nickels.",
+     "The government opened a secondX to meet demand.",
+     "Workers at theX inspect each coin for flaws.",
+     "The collector prized the rare error from theX.",
+     "She works the night shift at theX downtown.",
+     "TheX melted down the worn-out currency last month.",
+     "An armored truck delivered fresh coins from theX.",
+     "The museum displays the original press from the oldX.",
+     "Lawmakers authorized theX in the late eighteenth century.",
+     "Each shiny dime began life inside theX."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "mole",
+   "families": {
+    "animal": [
+     "TheX tunneled under the lawn and ruined the grass.",
+     "A fresh mound of dirt showed where theX dug.",
+     "The cat waited patiently beside theX hole.",
+     "Our dog tried to dig theX out of the flowerbed.",
+     "The gardener set a humane trap for theX.",
+     "AX has tiny eyes and powerful front paws.",
+     "TheX spends nearly its whole life underground.",
+     "Ridges of raised soil marked the path of theX.",
+     "The owl swooped down and snatched theX.",
+     "We watched theX push soil out of its tunnel.",
+     "TheX ate the grubs living in the compost pile.",
+     "A velvet-furredX surfaced briefly near the shed.",
+     "The flood drove theX above ground for once.",
+     "She felt the tunnel collapse where theX had dug.",
+     "The farmer cursed theX ruining his vegetable rows.",
+     "Its pink snout twitched as theX sniffed the air."
+    ],
+    "spy": [
+     "The agency suspected aX inside its own ranks.",
+     "TheX passed secrets to the rival embassy for years.",
+     "She uncovered theX after auditing the leaked files.",
+     "A trusted aide turned out to be theX.",
+     "TheX photographed the documents with a hidden camera.",
+     "Counterintelligence agents hunted theX for a decade.",
+     "TheX fed false reports to his own handlers.",
+     "Everyone in the department feared becoming the suspectedX.",
+     "The journalist exposed aX within the intelligence service.",
+     "TheX smuggled microfilm across the border in a heel.",
+     "Interrogators questioned every clerk to find theX.",
+     "The informant claimed aX worked on the committee.",
+     "His coded messages revealed the identity of theX.",
+     "TheX vanished before the arrests were announced.",
+     "She planted aX inside the smuggling ring.",
+     "The senator demanded to know who theX was."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "nail",
+   "families": {
+    "finger": [
+     "She painted eachX a deep shade of red.",
+     "He bit hisX nervously during the job interview.",
+     "The manicurist filed theX into a smooth oval.",
+     "A brokenX snagged on her silk sweater.",
+     "She trimmed herX with a small pair of scissors.",
+     "Dirt gathered under theX after gardening all morning.",
+     "The doctor pressed theX to check her circulation.",
+     "He tore aX while opening the stubborn envelope.",
+     "HerX glowed under the ultraviolet lamp at the salon.",
+     "The pianist kept everyX short for better playing.",
+     "She tapped aX impatiently against the desk.",
+     "A white spot appeared on theX of her thumb.",
+     "TheX on her ring finger had a tiny chip.",
+     "She soaked eachX in warm oil before the manicure.",
+     "The musician grew oneX long for fingerpicking.",
+     "He winced when theX bent backward on the climb."
+    ],
+    "metal-nail": [
+     "He hammered theX straight through the pine board.",
+     "The picture hung crooked on a singleX.",
+     "She pulled the rustyX out with a claw hammer.",
+     "A looseX caught his sleeve as he passed.",
+     "The carpenter drove theX flush with the surface.",
+     "He stepped on aX and limped for a week.",
+     "The fence post was secured with one galvanizedX.",
+     "She found a bentX behind the hardware store.",
+     "The horseshoe was fixed in place with a newX.",
+     "He bent theX with his very first hammer strike.",
+     "TheX poked through the sole of his boot.",
+     "A magnet in the toolbox held every strayX.",
+     "The roofer lost aX in the tall grass.",
+     "She marked the stud location with a smallX.",
+     "The old barn was held together by one stubbornX.",
+     "He hung the wreath on theX above the mantel."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "note",
+   "families": {
+    "music": [
+     "She held theX for four full beats.",
+     "The singer hit a highX during the chorus.",
+     "He played the wrongX and winced at the sound.",
+     "The melody ends on a long, lowX.",
+     "Each black key on the piano plays a sharpX.",
+     "The violinist tuned until theX rang true.",
+     "She hummed the firstX of her favorite song.",
+     "The choir sustained the finalX in perfect harmony.",
+     "He bent theX upward during the long blues solo.",
+     "TheX floated up from the flute and filled the hall.",
+     "She practiced theX until her fingers remembered it.",
+     "A sourX slipped into the trumpet solo.",
+     "The composer wrote a sharpX above the staff.",
+     "He tapped out theX softly on the practice pad.",
+     "The whole chord hung on one sustainedX.",
+     "Her voice cracked on the highestX of the aria."
+    ],
+    "message": [
+     "She left aX on the fridge saying dinner was ready.",
+     "He slipped a foldedX under her office door.",
+     "The teacher sent aX home about the field trip.",
+     "She found a thank-youX tucked inside the package.",
+     "He scribbled a quickX on the back of the receipt.",
+     "TheX on her desk said the meeting was canceled.",
+     "She passed aX across the aisle during class.",
+     "A warningX was taped to the broken elevator.",
+     "He pinned aX to the corkboard above his desk.",
+     "TheX ended with an apology and a smiley face.",
+     "She tucked a kindX into his lunch bag.",
+     "The landlord left aX about the water shutoff.",
+     "He read theX twice and smiled quietly.",
+     "A stickyX on the monitor reminded her to call.",
+     "TheX was unsigned, but she recognized the handwriting.",
+     "He crumpled theX and tossed it into the wastebasket."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "novel",
+   "families": {
+    "book": [
+     "She finished theX in a single rainy weekend.",
+     "TheX opens with a murder in a small town.",
+     "He stayed up past midnight reading theX.",
+     "The librarian recommended aX set during the war.",
+     "Her book club discussed theX over coffee and cake.",
+     "TheX spent twelve weeks on the bestseller list.",
+     "He wrote the first draft of theX by hand.",
+     "The movie was based on aX she loved in college.",
+     "She borrowed theX from a friend and never returned it.",
+     "The publisher rejected theX three times before accepting it.",
+     "A dog-eared copy of theX sat on the nightstand.",
+     "TheX follows three sisters across two decades.",
+     "He read the final chapter of theX on the train.",
+     "The teacher assigned aX for the summer reading list.",
+     "Critics praised theX for its vivid characters.",
+     "She signed copies of herX at the bookstore downtown."
+    ],
+    "new-adjective": [
+     "The engineer proposed aX solution to the flooding problem.",
+     "HerX approach saved the company thousands of dollars.",
+     "The study tested aX treatment for chronic pain.",
+     "He took aX angle on a very old question.",
+     "The chef unveiled aX dish made from local weeds.",
+     "TheirX design won first prize at the expo.",
+     "The paper introduced aX method for cleaning wastewater.",
+     "She pitched aX concept that nobody had tried before.",
+     "The startup built its brand on aX idea.",
+     "Researchers developed aX material stronger than steel.",
+     "The judge called the argument creative and entirelyX.",
+     "HisX strategy caught the competitors completely off guard.",
+     "The team devised aX way to recycle old tires.",
+     "The invention offered aX twist on the classic umbrella.",
+     "She found aX use for the abandoned railway tunnel.",
+     "The committee praised the plan as bold andX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "palm",
+   "families": {
+    "tree": [
+     "A tallX swayed gently above the white sand.",
+     "Coconuts hung in clusters beneath theX fronds.",
+     "The resort planted aX along every path.",
+     "She rested in the shade of a leaningX.",
+     "The hurricane snapped theX in half like a twig.",
+     "A monkey scrambled to the top of theX.",
+     "He tied the hammock to the trunk of aX.",
+     "The sunset silhouetted eachX along the coastline.",
+     "Fronds rustled overhead as theX caught the breeze.",
+     "The gardener trimmed dead fronds off theX.",
+     "A coconut dropped from theX onto the warm sand.",
+     "Each island postcard showed aX leaning over turquoise water.",
+     "They carved a heart into the bark of theX.",
+     "TheX bent low under the force of the storm.",
+     "Tourists photographed the ancientX near the lagoon.",
+     "ShadyX groves lined the road to the beach."
+    ],
+    "hand": [
+     "She held the coin tightly in herX.",
+     "He wiped a sweatyX on his jeans.",
+     "The fortune teller traced a line across herX.",
+     "He pressed hisX flat against the cold window.",
+     "A splinter lodged in the fleshy part of herX.",
+     "She caught the ball in theX of her left hand.",
+     "The toddler smeared bright paint across oneX.",
+     "He raised hisX to signal the group to stop.",
+     "She cupped herX to catch the dripping water.",
+     "The thorn scratched hisX when he grabbed the rose.",
+     "He slapped hisX against his forehead in disbelief.",
+     "Ink from the leaky marker stained herX.",
+     "She read the address written on hisX.",
+     "HisX blistered after hours of raking the yard.",
+     "The baby gripped her finger with a tinyX.",
+     "He showed the guard the pass stamped on hisX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "pen",
+   "families": {
+    "writing-tool": [
+     "She clicked theX and began to sign the form.",
+     "TheX ran out of ink halfway through the exam.",
+     "He borrowed aX from the bank teller.",
+     "Her favoriteX wrote in smooth blue lines.",
+     "The teacher graded the essays with a redX.",
+     "He chewed the cap of hisX during the lecture.",
+     "A fountainX rested in the leather gift box.",
+     "She doodled in the margins with a gelX.",
+     "TheX leaked inside his shirt pocket overnight.",
+     "He underlined the date twice with hisX.",
+     "She kept aX clipped to her journal cover.",
+     "The receptionist offered aX for the waiver.",
+     "His handwriting flowed best with this particularX.",
+     "She jotted the phone number down with aX.",
+     "TheX rolled off the desk and under the couch.",
+     "He sketched the skyline with a fine-tippedX."
+    ],
+    "animal-pen": [
+     "The farmer led the goat back into theX.",
+     "Mud covered every corner of the pigX.",
+     "She mucked out the horseX before breakfast.",
+     "The lamb escaped through a gap in theX.",
+     "He repaired the wooden rails of the cattleX.",
+     "Fresh straw was spread across the lambingX.",
+     "The puppy playX took up half the kitchen.",
+     "Chickens scratched around the dusty floor of theX.",
+     "The ranch hand counted every calf inside theX.",
+     "A fox tried to dig under the chickenX.",
+     "The vet checked the ewe inside the holdingX.",
+     "He hosed down the concrete slab of theX.",
+     "The goats huddled together at the back of theX.",
+     "She latched the gate of the rabbitX behind her.",
+     "The rodeo bulls waited in a cramped holdingX.",
+     "Rain turned the floor of the outdoorX to slop."
+    ]
+   },
+   "in_concept_set": true
+  }
+ ],
+ "control_words": [
+  {
+   "word": "rabbit",
+   "families": {
+    "wild_meadow": [
+     "A wildX darted across the meadow and vanished into the grass.",
+     "TheX nibbled clover at the edge of the cornfield.",
+     "We watched aX freeze when the hawk circled overhead.",
+     "The fox chased aX through the tall weeds.",
+     "AX dug a shallow burrow beneath the blackberry bushes.",
+     "TheX hopped along the fence line at dusk.",
+     "Fresh tracks showed where aX had crossed the snowy field.",
+     "The dog flushed aX out of the tall grass."
+    ],
+    "pet_home": [
+     "Her petX lives in a hutch behind the house.",
+     "The children feed theX lettuce and pellets every morning.",
+     "She brushed theX gently while it sat in her lap.",
+     "The vet trimmed the nails of our nervousX.",
+     "OurX chewed through the cord in the living room.",
+     "He built a larger cage for theX in the basement.",
+     "TheX thumped its foot whenever the vacuum started.",
+     "We let theX hop around the kitchen each evening."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "piano",
+   "families": {
+    "home_practice": [
+     "She practices theX for an hour after dinner.",
+     "The oldX in the living room needs tuning.",
+     "He inherited theX from his grandmother last year.",
+     "The children take turns playing theX on weekends.",
+     "A dustyX stood against the wall of the den.",
+     "She keeps family photos on top of theX.",
+     "The movers carried theX up two flights of stairs.",
+     "He plunked a few notes on theX before breakfast."
+    ],
+    "stage_performance": [
+     "TheX was rolled to the center of the concert hall.",
+     "She nodded to the crowd and sat down at theX.",
+     "The spotlight shone on the glossy blackX.",
+     "He played theX with the orchestra at the gala.",
+     "The tuner adjusted theX an hour before the recital.",
+     "Applause filled the hall as she stood up from theX.",
+     "The jazz trio gathered around theX on the small stage.",
+     "A grandX waited silently under the stage lights."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "carrot",
+   "families": {
+    "garden": [
+     "She pulled a longX out of the loose soil.",
+     "The deer nibbled the tops of everyX in the row.",
+     "He plantedX seeds in the raised bed this spring.",
+     "AX pushed its shoulders above the damp earth.",
+     "The farmer washed dirt off eachX at the well.",
+     "We thinned theX seedlings to give them space.",
+     "The frost sweetened everyX left in the ground.",
+     "She stored eachX in a crate of damp sand."
+    ],
+    "kitchen": [
+     "She grated aX into the salad for extra crunch.",
+     "The soup simmered with onion, celery, and a choppedX.",
+     "He dipped aX stick into the hummus.",
+     "The recipe calls for a shreddedX and some walnuts.",
+     "She roasted theX with honey until it caramelized.",
+     "A slicedX added color to the stir fry.",
+     "The toddler gnawed on a coldX during lunch.",
+     "He juiced aX with an apple for breakfast."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "ladder",
+   "families": {
+    "home": [
+     "He leaned theX against the gutter to clean it.",
+     "TheX was stored in the garage behind the bicycles.",
+     "She climbed theX to change the hallway light bulb.",
+     "The woodenX wobbled on the uneven basement floor.",
+     "He borrowed aX from the neighbor to reach the attic.",
+     "The cat watched her climb theX to the loft.",
+     "She folded theX and slid it behind the door.",
+     "A fresh coat of paint splattered the oldX."
+    ],
+    "work": [
+     "The painter carried theX up the scaffolding.",
+     "A firefighter steadied theX against the second-story window.",
+     "The crew extended theX to reach the power line.",
+     "He held theX while the roofer climbed down.",
+     "The orchard worker picked apples from the top of theX.",
+     "A longX leaned against the burning warehouse.",
+     "The electrician propped theX beside the streetlight.",
+     "Safety rules require two people to move thatX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "bucket",
+   "families": {
+    "home_chores": [
+     "She filled theX with soapy water to mop the floor.",
+     "TheX caught the drip from the leaking ceiling.",
+     "He carried aX of water to the vegetable garden.",
+     "The gardener mixed fertilizer in a large plasticX.",
+     "She soaked the muddy clothes in aX overnight.",
+     "TheX sat under the sink next to the cleaning supplies.",
+     "He scrubbed the porch with a brush and aX.",
+     "A crack in theX let the water seep out slowly."
+    ],
+    "beach_and_work": [
+     "The children filled theirX with wet sand at the shore.",
+     "She built a castle with a small redX and shovel.",
+     "He dropped theX into the well and pulled it up.",
+     "The crew mixed cement in a metalX.",
+     "AX of ice kept the drinks cold at the picnic.",
+     "The fisherman tossed the catch into aX on the dock.",
+     "She collected seashells in her littleX all afternoon.",
+     "The worker poured aX of gravel into the hole."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "pillow",
+   "families": {
+    "bedroom": [
+     "She fluffed theX before lying down to sleep.",
+     "TheX felt cool and soft against her cheek.",
+     "He stacked an extraX behind his back to read.",
+     "The cat slept on theX for most of the afternoon.",
+     "She changed theX case every Sunday without fail.",
+     "He hid the folded letter under hisX that night.",
+     "TheX on the guest bed smelled faintly of lavender.",
+     "She hugged theX while watching the sad movie."
+    ],
+    "travel": [
+     "He brought a smallX for the overnight flight.",
+     "She rested her head on theX in the car.",
+     "The neckX made the long bus ride bearable.",
+     "He squeezed theX into his bulging carry-on bag.",
+     "She napped against theX during the train ride.",
+     "The inflatableX folded flat inside her small backpack.",
+     "He wedged theX between his shoulder and the window.",
+     "The flight attendant smiled and offered her an extraX."
+    ]
+   },
+   "in_concept_set": false
+  },
+  {
+   "word": "spoon",
+   "families": {
+    "kitchen": [
+     "She stirred the simmering soup with a long woodenX.",
+     "TheX rested against the rim of the sauce pot.",
+     "He scooped the flour with a battered metalX.",
+     "She washed the stickyX under hot running water.",
+     "TheX clattered into the sink full of dishes.",
+     "He tasted the stew from theX and nodded.",
+     "She used theX to drizzle glaze over the cake.",
+     "She measured the salt with a small metalX."
+    ],
+    "dining": [
+     "He set aX beside each bowl at the table.",
+     "She accidentally dropped herX onto the restaurant floor.",
+     "The baby banged theX on the high chair tray.",
+     "He stirred sugar into his tea with theX.",
+     "She polished each silverX before the guests arrived.",
+     "The waiter replaced the dirtyX with a clean one.",
+     "He balanced theX across the empty dessert bowl.",
+     "The toddler threw theX across the dining room."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "candle",
+   "families": {
+    "home": [
+     "TheX flickered whenever wind slipped through the cracked window.",
+     "She lit aX as soon as the power went out.",
+     "TheX slowly dripped wax onto the old wooden dresser.",
+     "He read his book by the light of aX.",
+     "TheX on the mantel smelled sweetly of vanilla.",
+     "She trimmed the wick so theX would burn evenly.",
+     "A singleX lit the whole kitchen during the storm.",
+     "TheX guttered and died in a puff of smoke."
+    ],
+    "celebration": [
+     "EachX on the cake stood for one happy year.",
+     "He blew out theX with one enormous breath.",
+     "She stuck a blueX into the top of the cupcake.",
+     "TheX on the birthday cake refused to go out.",
+     "Each guest held a smallX during the evening ceremony.",
+     "She relit theX that the breeze had blown out.",
+     "TheX burned in the window for the holiday.",
+     "Everyone sang while theX flickered on the cake."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "helmet",
+   "families": {
+    "sports": [
+     "The cyclist buckled hisX before the long race.",
+     "She wore a paddedX during every football practice.",
+     "TheX protected his head when he fell off the skateboard.",
+     "He hung hisX on the handlebars after the ride.",
+     "The coach inspected eachX for cracks before the game.",
+     "HerX slipped sideways as she rounded third base.",
+     "The goalie adjusted hisX between the third-period plays.",
+     "He taped his number onto the back of theX."
+    ],
+    "construction": [
+     "The worker put on aX before entering the site.",
+     "A yellowX hung from a nail in the shed.",
+     "The foreman made everyone wear aX at the site.",
+     "HerX nearly fell off when the ladder shook hard.",
+     "He wiped the dust off hisX at lunch break.",
+     "The inspector's whiteX stood out among the crew.",
+     "A falling brick dented hisX but spared his skull.",
+     "She clipped a lamp to the front of herX."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "tractor",
+   "families": {
+    "field": [
+     "TheX pulled the plow through the heavy soil.",
+     "He drove theX across the muddy field at dawn.",
+     "TheX hauled a long trailer full of hay bales.",
+     "She steered theX in straight rows for planting.",
+     "TheX got stuck in the wet corner of the field.",
+     "Dust rose behind theX as it cut the wheat.",
+     "TheX pulled the cultivator between the corn rows.",
+     "He refueled theX before tilling the east pasture."
+    ],
+    "farmyard": [
+     "TheX sat in the barn behind the workshop.",
+     "He parked theX under the big oak tree.",
+     "The oldX leaked oil onto the garage floor.",
+     "She coaxed theX to start on the cold morning.",
+     "TheX needed a new tire before the harvest.",
+     "He washed the mud off theX with a hose.",
+     "The greenX had been in the family for decades.",
+     "She climbed down from theX and waved at us."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "guitar",
+   "families": {
+    "practice_learning": [
+     "She practiced the new chord on herX every evening.",
+     "TheX leaned against the wall of his small bedroom.",
+     "He tuned each string of theX before the lesson.",
+     "Her fingers ached after an hour with theX.",
+     "The teacher showed him a simpler grip on theX.",
+     "He kept a spare pick inside theX case.",
+     "She strummed theX softly so the neighbors would not complain.",
+     "TheX went out of tune whenever the weather changed."
+    ],
+    "performance_stage": [
+     "The crowd roared when he raised theX overhead.",
+     "Her solo on theX brought the arena to its feet.",
+     "Colored beams flashed across the polishedX onstage.",
+     "He smashed theX as the finale came to an end.",
+     "The sound engineer plugged in theX before soundcheck.",
+     "She spun with theX as the drums kicked in.",
+     "TheX solo stretched on for three roaring minutes.",
+     "He swapped theX between songs during the encore."
+    ]
+   },
+   "in_concept_set": true
+  },
+  {
+   "word": "sofa",
+   "families": {
+    "living_room": [
+     "The cat slept stretched across theX all afternoon.",
+     "She sank into theX with a bowl of popcorn.",
+     "Cracker crumbs had vanished between the cushions of theX.",
+     "He napped on theX during the football game.",
+     "The dog left muddy prints all over theX.",
+     "They pushed theX closer to the fireplace in winter.",
+     "A knitted blanket was draped over the back of theX.",
+     "The kids built a fort behind theX on weekends."
+    ],
+    "furniture_shopping": [
+     "She tested everyX in the showroom before choosing one.",
+     "TheX was on sale for half its usual price.",
+     "Delivery men carried theX up three narrow flights.",
+     "He measured the doorway before buying theX.",
+     "The salesperson described theX as stain-resistant and durable.",
+     "They chose a leatherX instead of the fabric one.",
+     "The store offered free delivery on theX this month.",
+     "She paid for theX in three monthly installments."
+    ]
+   },
+   "in_concept_set": false
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "config": {
+  "paper_modified": true,
+  "center_scope": "split_A"
+ },
+ "static_main_retained": true,
+ "dynamics_main_retained": true,
+ "causal_scope": "small immediate measured-head effects; no training-history exclusion",
+ "crosslayer_positive_increment_supported": false,
+ "bridge_formal": {
+  "160M": {
+   "128": false,
+   "143000": false
+  },
+  "410M": {
+   "128": true,
+   "143000": true
+  },
+  "1B": {
+   "128": false,
+   "143000": true
+  }
+ },
+ "composition_oracle_negative_fraction_143000": {
+  "pythia-70m": 0.6335877862595419,
+  "pythia-160m": 0.4312977099236641
+ },
+ "report": "results_v2/intermediate_revision_report.md",
+ "metadata": {
+  "created_utc": "2026-12-14T09:40:58.685178+00:00",
+  "protocol": {
+   "version": "v2",
+   "center_scope": "split_A",
+   "config_path": "results_v2/config.json",
+   "config_sha256": "f341191e05f2041497cd1cdfe0b632816ad9c4ca188299875137d70cf36dd276"
+  },
+  "code": {
+   "base_commit": "13e32fef1bdd737637131d37db70707940cdfa6e",
+   "source_dirty": true,
+   "source_sha256": {
+    "src/__init__.py": "68e3a8f5db686dedf8fd8efbf707fa67a9c48eb4ce4bc9a983ba68044fff3c45",
+    "src/collapse.py": "398d8c7f16b5798db7ae1b8da0f2a8c8d2326ba9de340cb9839e3d7413345cc8",
+    "src/extract.py": "3e86a4149382cfaaaf172586586e2a2aa3ba2300de4de16f3cce3f7e3a10a514",
+    "src/fig_paper.py": "cef15a43a4bd9cebb211dfb03eab26600b61fa97278028eb7da7ae708b34e95d",
+    "src/induction.py": "53a278b854487005eb253dab577c5cdda2ea6236e011988fbb40f55a2288e007",
+    "src/induction_ablation.py": "60a3cbe4f7691645d825affbd25779a522e46db6fd6e41856ae15337fd951712",
+    "src/induction_ablation_topk.py": "5571c7568c5947796cd1441131b4882fc0112676a24482831e38f93a57123660",
+    "src/m0_analogy.py": "6733d75f0d8de62560e0ad7594838dfaa0462ad8e860eb51b6fe486a2be84efe",
+    "src/m1_extract.py": "fda319c6fc4d50dcf35832b94a0155cd934a1bc377436a81970b60798ef8099f",
+    "src/m1_recon.py": "3cc08ff29921852ccff13cb75a778e65eb2a3a26882ab63c2fda5ed5eafa078b",
+    "src/m1_report.py": "10cec968ac8519626bebc218b75a7863ec0f98f15caf6e849b7c9e65f3c456d4",
+    "src/m1_vocab.py": "1cbace9d7cfe05461f7fe9c0c538f880a969ee52659581458c0993c0993b422b",
+    "src/m2_410m.py": "6903aaa411bb62f2e95f1b9475e242bb270a0ed9ccdb2dd565bdbbee3b0160eb",
+    "src/m2_dynamics.py": "8100b1c7b42b5ef1d828c6a26da547fc492e88729f4ca6c4d630cba30090e266",
+    "src/m2_late_followup.py": "468c729b21b96baca58d1e3fac1922a6091b14d2b3c2ad7f228e7512945a8205",
+    "src/m2_report.py": "1162d354d284729cdcf07a8e34f54f38806c1d432becd65f093f3867cffb4ffa",
+    "src/m2_stats.py": "146a13741aae623dea261b9d0501bfca9539bee3e2f7ef6f629386da2ef74a0f",
+    "src/m2_vocab.py": "708e24445b1cc0ed230059a6e480b43c1c3c386dde034d809279a49a8511da92",
+    "src/m2b_battery.py": "7ee6e670fcdba5fc0a8c63c6aabe9ce1df3d523b994de7353ca9d6de344cb1ff",
+    "src/m2c_anisotropy.py": "00a1e33f6f6d101b589803a9039730c57ccb702d90a4b2dcec6d1b3643c1bfd6",
+    "src/m2d_crosslayer.py": "caf97934f8be4d8878c0d45cfcb8d9f49385d0b528d1b241763e4b05c67f17b8",
+    "src/m2d_direct_control.py": "88bf020ec96a7e7e1fc30ee05758348595168a7744fca0e3f164b0eb9c2ce7f1",
+    "src/m2e_robustness.py": "e0d52a4fcb13adc0bec5abefa78d0bd1cc0464c1e883a0ffad95097367a0a5de",
+    "src/m3_analysis.py": "ade3d4243083214b88cfa1db698b2894e10e2ea8b428cadd783e2108050f1130",
+    "src/m3_drift_norms.py": "a485c0d4cdf2514606d50807cca88838e3761a28fd2b1907881b50d5a8990100",
+    "src/m3_extract.py": "04ebb9e38ea8006be8db3ab69fb32299160bacef4de3dcdceaf9b6067ca0929e",
+    "src/protocol.py": "a9d60c62b3a12e50bfa11a45d9c887a25a0f7c9e155685e3a6e635e485f99c04",
+    "src/t1_compositionality.py": "41da24190b7acbe4bd5f25bfd4d1b95df02730378dee9400f3a54fa92c6fda88",
+    "src/tests.py": "a65447d9bb53ee2a373079433f097e8b3301e66275ab014f0321a24e72f6e54d",
+    "src/v2_ablation.py": "4372049cef7865fcdbaac030bad34b68865d8fc4428385cd97f8cd18166dd18d",
+    "src/v2_appendix.py": "85a5cadcd3a494661c023685f1fe78d9e5add0feb74cf074a4e0188dbc88a770",
+    "src/v2_aux.py": "89e7aeda8387a9771dc117a31d0f2618d02e04b1db6c1ca0d3976cbb69da6a88",
+    "src/v2_bridge.py": "78deffcee0aa878fdcfb5e2db1a002317d129fb06bab11c8b701858fad9ff8d2",
+    "src/v2_common.py": "8ae80a64fcb47a71f2552ea799b3e01e5b93561e3c001c7d297a22d5c85187c8",
+    "src/v2_crosslayer.py": "f453cd2316a966209557facad6cec8083315066717e131c4d4f3b43dbfecd934",
+    "src/v2_dynamics.py": "5f841ed173d0d763b6912749eeedb990b27ad8dae126463561515094fc55419d",
+    "src/v2_figures.py": "0a4aa6a6a8b08fc327e8443c74df090214c722eace02fd8c7f75df4e81d982bc",
+    "src/v2_manifest.py": "5c3e5c32c2453031cf9f16a1a6a075b4d8ab3c55f3f02fc46b40313011b6a7ba",
+    "src/v2_paper_audit.py": "d82e83c78af62e280135c0e32717983a4b14afca45fe59822fa8f76c86bd4fe0",
+    "src/v2_pilot.py": "8a88f33b435c65a81640b8bc264d18b09725b737cda668ab1fbab828dd11d434",
+    "src/v2_pipeline.py": "94c5c5c33b6eb68e21fe936be6570d2744185169280fae870da6855280e7a6ca",
+    "src/v2_report.py": "e83f1cb6fcec62a69587e1ad17534a5011380d1ad0549fbc05fd4b46758e8477",
+    "src/vocab.py": "9125b35c37eaaca487b86014b7cb29aadeb7aa89e9ec0e73f5528b5b72e7909a",
+    "scripts/download_wu.py": "9b14d15bb5208aa57088bd6ba8d1a850da7c271615a3b615b22933fab2c659f6",
+    "scripts/m2_410m_gated_extract.sh": "4e6403c95214d78919ce3b732b40ece07611ae968a7a2c7709dd7613a399c4a4",
+    "scripts/m3_1b_gated.sh": "51a4bd16f4cf89792d42682d0952b48b891dcaa1cd426b8e62e989d7c7672211",
+    "scripts/m3_410m_download.sh": "54bbb5a49f15c409f376a9ae30729af9919d871e96b4a39528332a052230ebc5"
+   }
+  },
+  "input_sha256": {
+   "results_v2/01_static_determinacy/module1_metrics.json": "7038e0d028675f2ed1bb4490742f9bc20acc89ddce45733258c611db6f9a4a32",
+   "results_v2/02_training_dynamics/module2_metrics.json": "adea24842a02b375270ae35f39efbcb8fabc2b9385c8d0a26077de6a910a442f",
+   "results_v2/02_training_dynamics/module2_stats.json": "c4ce57930ed315dda690869c44e84d28c9145686ebb27d7b8f30fb040a483371",
+   "results_v2/02_training_dynamics/module2_late_followup.json": "dd00edda0cdd85b58d960757edd38dffd1bc6ce0745eefdba9f187262cd2c9d6",
+   "results_v2/03_robustness_and_mechanism/induction_zero_ablation.json": "fe098f1abd472b3b5562bafd6536b39c0b32ece1c2f583ed0ab93ba347e4a05b",
+   "results_v2/03_robustness_and_mechanism/module2_battery.json": "8b86481fd71fe631403bf07b9329e89c3a81d9377d735b155eb59818e52a5508",
+   "results_v2/03_robustness_and_mechanism/module2_robustness.json": "2fed7cd6a923f4c67619d404a730a075c3302c61f7fc19c4c6068ede893fa107",
+   "results_v2/04_crosslayer/module2_crosslayer_v2.json": "85a5531494798c2818d25bae118d961cb7817cdc1bc152fd7194ef7bfd76e98f",
+   "results_v2/05_compositionality/module2_compositionality.json": "40e27c5421d9b95726d04b7079b25cfbb085ea6f9db61c54745a193c7fec07f7",
+   "results_v2/06_context_drift/module3_drift.json": "ebbc21010133b9baaa972b6eddeaf4b2c263897ce90e806d37a8ae7dd1811999",
+   "results_v2/06_context_drift/module3_drift_410m.json": "85b3cebaab94dd32a066f1a97fc6241b0064fa2d4b6b7dd1a3cc0f8932a6f5b8",
+   "results_v2/06_context_drift/module3_drift_1b.json": "4e6e5f94b1381e3c730e7b9721ae01a16f8d6a3f6e9cef7e331eeb9f141507ca"
+  },
+  "vocab_sha256": {}
+ }
+}

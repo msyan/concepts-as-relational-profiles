@@ -1,0 +1,70 @@
+{
+  "source": "Local Matplotlib rendering; no external image-generation service used",
+  "numerical_data_unchanged": true,
+  "outputs": [
+    {
+      "path": "fig1_schematic.pdf",
+      "bytes": 25462
+    },
+    {
+      "path": "fig1_schematic.png",
+      "bytes": 113171
+    },
+    {
+      "path": "fig2_dynamics.pdf",
+      "bytes": 31408
+    },
+    {
+      "path": "fig2_dynamics.png",
+      "bytes": 523349
+    },
+    {
+      "path": "fig3_static.pdf",
+      "bytes": 23480
+    },
+    {
+      "path": "fig3_static.png",
+      "bytes": 194203
+    },
+    {
+      "path": "fig4_crosslayer.pdf",
+      "bytes": 32755
+    },
+    {
+      "path": "fig4_crosslayer.png",
+      "bytes": 316845
+    },
+    {
+      "path": "fig5_bridge.pdf",
+      "bytes": 24939
+    },
+    {
+      "path": "fig5_bridge.png",
+      "bytes": 327997
+    },
+    {
+      "path": "fig6_compositionality.pdf",
+      "bytes": 25366
+    },
+    {
+      "path": "fig6_compositionality.png",
+      "bytes": 253562
+    },
+    {
+      "path": "fig7_robustness.pdf",
+      "bytes": 26688
+    },
+    {
+      "path": "fig7_robustness.png",
+      "bytes": 217209
+    },
+    {
+      "path": "graphical_abstract.pdf",
+      "bytes": 40053
+    },
+    {
+      "path": "graphical_abstract.png",
+      "bytes": 269378
+    }
+  ]
+}

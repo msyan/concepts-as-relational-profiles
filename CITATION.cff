@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or the associated report, please cite both as appropriate."
+title: "Concepts as Relational Profiles: Public Analysis and Reproduction Code"
+version: 1.0.0
+date-released: 2026-12-23
+repository-code: "https://github.com/msyan/concepts-as-relational-profiles"
+doi: "10.5281/zenodo.25550935"
+license: MIT
+authors:
+  - name: "Mengshi Yan"
+keywords:
+  - language models
+  - interpretability
+  - relational profiles
+  - directional decodability
+  - Yoneda embedding
+  - Pythia
+preferred-citation:
+  type: report
+  title: "Concepts as Relational Profiles: An Exploratory Study of Directional Decodability and Language-Model Training Dynamics"
+  authors:
+    - name: "Mengshi Yan"
+  year: 2026
+  publisher: Zenodo
+  doi: "10.5281/zenodo.25550935"
+  license: CC-BY-4.0

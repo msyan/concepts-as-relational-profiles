@@ -1,0 +1,155 @@
+{
+ "config": {
+  "model": "pythia-160m",
+  "steps": [
+   128,
+   8000,
+   143000
+  ],
+  "center_scope": "split_A",
+  "gate": "inspect curve direction before full run"
+ },
+ "static_headline": {
+  "v1": 0.5146620869636536,
+  "v2": 0.5186467170715332
+ },
+ "dynamic": {
+  "128": {
+   "v1_final": 0.7827544808387756,
+   "v2_final": 0.7842070460319519,
+   "v2_per_layer": [
+    0.4863402843475342,
+    0.530928909778595,
+    0.5629210472106934,
+    0.5901299715042114,
+    0.6208264231681824,
+    0.6547666788101196,
+    0.6830435395240784,
+    0.7064986228942871,
+    0.7294800877571106,
+    0.7505224943161011,
+    0.7688635587692261,
+    0.7842070460319519
+   ],
+   "v2_shuffled_final": -0.04297879338264465
+  },
+  "8000": {
+   "v1_final": 0.6081880331039429,
+   "v2_final": 0.6128824949264526,
+   "v2_per_layer": [
+    0.5368780493736267,
+    0.5338448882102966,
+    0.5975849628448486,
+    0.6274697184562683,
+    0.6375752687454224,
+    0.6455039978027344,
+    0.6520299315452576,
+    0.6564970016479492,
+    0.655819833278656,
+    0.636940598487854,
+    0.6125007271766663,
+    0.6128824949264526
+   ],
+   "v2_shuffled_final": -0.010484314523637295
+  },
+  "143000": {
+   "v1_final": 0.6912859678268433,
+   "v2_final": 0.696675717830658,
+   "v2_per_layer": [
+    0.4681989252567291,
+    0.49319934844970703,
+    0.555137574672699,
+    0.7086570858955383,
+    0.7322525978088379,
+    0.7447410821914673,
+    0.7478910088539124,
+    0.748054027557373,
+    0.7470478415489197,
+    0.6792368292808533,
+    0.6347256302833557,
+    0.696675717830658
+   ],
+   "v2_shuffled_final": -0.08979114145040512
+  }
+ },
+ "contrasts": {
+  "128_vs_8000": {
+   "mean_diff": 0.17132455012300513,
+   "ci_lo": 0.15186025531409864,
+   "ci_hi": 0.19046844856424647,
+   "ci_half_width": 0.019304096625073916,
+   "p_two_sided": 0.00019998000199980003,
+   "n_boot": 10000
+  },
+  "143000_vs_8000": {
+   "mean_diff": 0.0837932098042834,
+   "ci_lo": 0.05196436052466487,
+   "ci_hi": 0.11525459667811026,
+   "ci_half_width": 0.0316451180767227,
+   "p_two_sided": 0.00019998000199980003,
+   "n_boot": 10000
+  }
+ },
+ "bridge_formal_pass": {
+  "128": false,
+  "143000": false
+ },
+ "metadata": {
+  "created_utc": "2026-12-09T14:29:39.054810+00:00",
+  "protocol": {
+   "version": "v2",
+   "center_scope": "split_A",
+   "config_path": "results_v2/config.json",
+   "config_sha256": "f341191e05f2041497cd1cdfe0b632816ad9c4ca188299875137d70cf36dd276"
+  },
+  "code": {
+   "base_commit": "13e32fef1bdd737637131d37db70707940cdfa6e",
+   "source_dirty": true,
+   "source_sha256": {
+    "src/__init__.py": "68e3a8f5db686dedf8fd8efbf707fa67a9c48eb4ce4bc9a983ba68044fff3c45",
+    "src/collapse.py": "398d8c7f16b5798db7ae1b8da0f2a8c8d2326ba9de340cb9839e3d7413345cc8",
+    "src/extract.py": "3e86a4149382cfaaaf172586586e2a2aa3ba2300de4de16f3cce3f7e3a10a514",
+    "src/fig_paper.py": "cef15a43a4bd9cebb211dfb03eab26600b61fa97278028eb7da7ae708b34e95d",
+    "src/induction.py": "53a278b854487005eb253dab577c5cdda2ea6236e011988fbb40f55a2288e007",
+    "src/induction_ablation.py": "60a3cbe4f7691645d825affbd25779a522e46db6fd6e41856ae15337fd951712",
+    "src/induction_ablation_topk.py": "5571c7568c5947796cd1441131b4882fc0112676a24482831e38f93a57123660",
+    "src/m0_analogy.py": "6733d75f0d8de62560e0ad7594838dfaa0462ad8e860eb51b6fe486a2be84efe",
+    "src/m1_extract.py": "fda319c6fc4d50dcf35832b94a0155cd934a1bc377436a81970b60798ef8099f",
+    "src/m1_recon.py": "d894f65dc7a609a9f31a64f8eb5effbf1ae7aff5aca7429c378f71905e5525cd",
+    "src/m1_report.py": "10cec968ac8519626bebc218b75a7863ec0f98f15caf6e849b7c9e65f3c456d4",
+    "src/m1_vocab.py": "1cbace9d7cfe05461f7fe9c0c538f880a969ee52659581458c0993c0993b422b",
+    "src/m2_410m.py": "6903aaa411bb62f2e95f1b9475e242bb270a0ed9ccdb2dd565bdbbee3b0160eb",
+    "src/m2_dynamics.py": "8100b1c7b42b5ef1d828c6a26da547fc492e88729f4ca6c4d630cba30090e266",
+    "src/m2_late_followup.py": "468c729b21b96baca58d1e3fac1922a6091b14d2b3c2ad7f228e7512945a8205",
+    "src/m2_report.py": "1162d354d284729cdcf07a8e34f54f38806c1d432becd65f093f3867cffb4ffa",
+    "src/m2_stats.py": "146a13741aae623dea261b9d0501bfca9539bee3e2f7ef6f629386da2ef74a0f",
+    "src/m2_vocab.py": "708e24445b1cc0ed230059a6e480b43c1c3c386dde034d809279a49a8511da92",
+    "src/m2b_battery.py": "7ee6e670fcdba5fc0a8c63c6aabe9ce1df3d523b994de7353ca9d6de344cb1ff",
+    "src/m2c_anisotropy.py": "00a1e33f6f6d101b589803a9039730c57ccb702d90a4b2dcec6d1b3643c1bfd6",
+    "src/m2d_crosslayer.py": "d2d55e5743d6867fac05407c1178f13cc6883d31668abd2b828468dc5d028b57",
+    "src/m2d_direct_control.py": "13c65fbc8b721aef4201d310b6cf1f9a865f7a1d2d432a90662ed6fe962d0fe3",
+    "src/m2e_robustness.py": "e0d52a4fcb13adc0bec5abefa78d0bd1cc0464c1e883a0ffad95097367a0a5de",
+    "src/m3_analysis.py": "ade3d4243083214b88cfa1db698b2894e10e2ea8b428cadd783e2108050f1130",
+    "src/m3_drift_norms.py": "a485c0d4cdf2514606d50807cca88838e3761a28fd2b1907881b50d5a8990100",
+    "src/m3_extract.py": "04ebb9e38ea8006be8db3ab69fb32299160bacef4de3dcdceaf9b6067ca0929e",
+    "src/protocol.py": "a9d60c62b3a12e50bfa11a45d9c887a25a0f7c9e155685e3a6e635e485f99c04",
+    "src/t1_compositionality.py": "41da24190b7acbe4bd5f25bfd4d1b95df02730378dee9400f3a54fa92c6fda88",
+    "src/tests.py": "a65447d9bb53ee2a373079433f097e8b3301e66275ab014f0321a24e72f6e54d",
+    "src/v2_bridge.py": "b297d3969986800a728b0e1caf0876518958d47e6fa539b2a7bb55d3efc0de01",
+    "src/v2_common.py": "9f562d96e44dad5a9a02224b0886c3bb6c3288ab93ec64e1ea987d0707ff7b8c",
+    "src/v2_dynamics.py": "5f841ed173d0d763b6912749eeedb990b27ad8dae126463561515094fc55419d",
+    "src/v2_pilot.py": "8a88f33b435c65a81640b8bc264d18b09725b737cda668ab1fbab828dd11d434",
+    "src/v2_pipeline.py": "7aac6d4504918345c7a8f918bce1a304906f4f81d231ec6a168fa25078d5cf37",
+    "src/vocab.py": "9125b35c37eaaca487b86014b7cb29aadeb7aa89e9ec0e73f5528b5b72e7909a"
+   }
+  },
+  "input_sha256": {
+   "data/reps/module2_pythia-160m_step128.npz": "4e83e047b0a70cf431ce57a858a8af429ac0f2f6126c12c11d75e9a5fa6c7a38",
+   "data/reps/module2_pythia-160m_step8000.npz": "0aa8c420694dedca9bda87d36306470067b71a3bee4c4bd80b36548c17668576",
+   "data/reps/module2_pythia-160m_step143000.npz": "5ded9c1e6371f8a01edb51e2e78aa549ae2265d0e575e3fda69ef55d53c25734"
+  },
+  "vocab_sha256": {
+   "data/module2_vocab_pythia.json": "174bf1a0d37fb1e2c3c34fd06a0bc2f750982060397af48cede9766591e1ae6e"
+  }
+ }
+}

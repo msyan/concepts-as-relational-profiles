@@ -1,0 +1,122 @@
+{
+ "config": {
+  "protocol": "v2",
+  "paper": "paper/main.md",
+  "appendix": "paper/appendix.md"
+ },
+ "checks": {
+  "required_v2_claims_present": true,
+  "banned_legacy_claims_absent": true,
+  "no_zero_p_value": true,
+  "latex_delimiters_and_braces": true,
+  "no_legacy_lu_2025": true,
+  "main_and_figures_marked_v2": true,
+  "paper_figures_synchronized": true,
+  "protected_v1_unchanged": true,
+  "seven_figures_linked_and_present": true,
+  "six_tables_present_in_order": true,
+  "bridge_bold_only_full_pass": true,
+  "appendix_all_20_ablation_conditions": true,
+  "appendix_all_head_identities": true,
+  "appendix_all_10_crosslayer_matrices": true,
+  "appendix_all_1b_18_checkpoints": true,
+  "appendix_oracle_quantiles": true,
+  "main_local_links_resolve": true
+ },
+ "passed": true,
+ "details": {
+  "missing_v2_claims": [],
+  "banned_claims_present": [],
+  "math_formula_counts": {
+   "inline": 40,
+   "display": 1
+  },
+  "figure_failures": [],
+  "table_failures": [],
+  "missing_ablation_conditions": [],
+  "missing_head_identities": [],
+  "missing_crosslayer_matrices": [],
+  "missing_1b_checkpoints": [],
+  "broken_local_links": [],
+  "counts": {
+   "main_words": 6970,
+   "appendix_words": 6013,
+   "ablation_conditions": 20,
+   "crosslayer_matrices": 10,
+   "bridge_1b_checkpoints": 18,
+   "figures": 7,
+   "tables": 6
+  }
+ },
+ "metadata": {
+  "created_utc": "2026-12-14T09:40:58.404289+00:00",
+  "protocol": {
+   "version": "v2",
+   "center_scope": "split_A",
+   "config_path": "results_v2/config.json",
+   "config_sha256": "f341191e05f2041497cd1cdfe0b632816ad9c4ca188299875137d70cf36dd276"
+  },
+  "code": {
+   "base_commit": "13e32fef1bdd737637131d37db70707940cdfa6e",
+   "source_dirty": true,
+   "source_sha256": {
+    "src/__init__.py": "68e3a8f5db686dedf8fd8efbf707fa67a9c48eb4ce4bc9a983ba68044fff3c45",
+    "src/collapse.py": "398d8c7f16b5798db7ae1b8da0f2a8c8d2326ba9de340cb9839e3d7413345cc8",
+    "src/extract.py": "3e86a4149382cfaaaf172586586e2a2aa3ba2300de4de16f3cce3f7e3a10a514",
+    "src/fig_paper.py": "cef15a43a4bd9cebb211dfb03eab26600b61fa97278028eb7da7ae708b34e95d",
+    "src/induction.py": "53a278b854487005eb253dab577c5cdda2ea6236e011988fbb40f55a2288e007",
+    "src/induction_ablation.py": "60a3cbe4f7691645d825affbd25779a522e46db6fd6e41856ae15337fd951712",
+    "src/induction_ablation_topk.py": "5571c7568c5947796cd1441131b4882fc0112676a24482831e38f93a57123660",
+    "src/m0_analogy.py": "6733d75f0d8de62560e0ad7594838dfaa0462ad8e860eb51b6fe486a2be84efe",
+    "src/m1_extract.py": "fda319c6fc4d50dcf35832b94a0155cd934a1bc377436a81970b60798ef8099f",
+    "src/m1_recon.py": "3cc08ff29921852ccff13cb75a778e65eb2a3a26882ab63c2fda5ed5eafa078b",
+    "src/m1_report.py": "10cec968ac8519626bebc218b75a7863ec0f98f15caf6e849b7c9e65f3c456d4",
+    "src/m1_vocab.py": "1cbace9d7cfe05461f7fe9c0c538f880a969ee52659581458c0993c0993b422b",
+    "src/m2_410m.py": "6903aaa411bb62f2e95f1b9475e242bb270a0ed9ccdb2dd565bdbbee3b0160eb",
+    "src/m2_dynamics.py": "8100b1c7b42b5ef1d828c6a26da547fc492e88729f4ca6c4d630cba30090e266",
+    "src/m2_late_followup.py": "468c729b21b96baca58d1e3fac1922a6091b14d2b3c2ad7f228e7512945a8205",
+    "src/m2_report.py": "1162d354d284729cdcf07a8e34f54f38806c1d432becd65f093f3867cffb4ffa",
+    "src/m2_stats.py": "146a13741aae623dea261b9d0501bfca9539bee3e2f7ef6f629386da2ef74a0f",
+    "src/m2_vocab.py": "708e24445b1cc0ed230059a6e480b43c1c3c386dde034d809279a49a8511da92",
+    "src/m2b_battery.py": "7ee6e670fcdba5fc0a8c63c6aabe9ce1df3d523b994de7353ca9d6de344cb1ff",
+    "src/m2c_anisotropy.py": "00a1e33f6f6d101b589803a9039730c57ccb702d90a4b2dcec6d1b3643c1bfd6",
+    "src/m2d_crosslayer.py": "caf97934f8be4d8878c0d45cfcb8d9f49385d0b528d1b241763e4b05c67f17b8",
+    "src/m2d_direct_control.py": "88bf020ec96a7e7e1fc30ee05758348595168a7744fca0e3f164b0eb9c2ce7f1",
+    "src/m2e_robustness.py": "e0d52a4fcb13adc0bec5abefa78d0bd1cc0464c1e883a0ffad95097367a0a5de",
+    "src/m3_analysis.py": "ade3d4243083214b88cfa1db698b2894e10e2ea8b428cadd783e2108050f1130",
+    "src/m3_drift_norms.py": "a485c0d4cdf2514606d50807cca88838e3761a28fd2b1907881b50d5a8990100",
+    "src/m3_extract.py": "04ebb9e38ea8006be8db3ab69fb32299160bacef4de3dcdceaf9b6067ca0929e",
+    "src/protocol.py": "a9d60c62b3a12e50bfa11a45d9c887a25a0f7c9e155685e3a6e635e485f99c04",
+    "src/t1_compositionality.py": "41da24190b7acbe4bd5f25bfd4d1b95df02730378dee9400f3a54fa92c6fda88",
+    "src/tests.py": "a65447d9bb53ee2a373079433f097e8b3301e66275ab014f0321a24e72f6e54d",
+    "src/v2_ablation.py": "4372049cef7865fcdbaac030bad34b68865d8fc4428385cd97f8cd18166dd18d",
+    "src/v2_appendix.py": "85a5cadcd3a494661c023685f1fe78d9e5add0feb74cf074a4e0188dbc88a770",
+    "src/v2_aux.py": "89e7aeda8387a9771dc117a31d0f2618d02e04b1db6c1ca0d3976cbb69da6a88",
+    "src/v2_bridge.py": "78deffcee0aa878fdcfb5e2db1a002317d129fb06bab11c8b701858fad9ff8d2",
+    "src/v2_common.py": "8ae80a64fcb47a71f2552ea799b3e01e5b93561e3c001c7d297a22d5c85187c8",
+    "src/v2_crosslayer.py": "f453cd2316a966209557facad6cec8083315066717e131c4d4f3b43dbfecd934",
+    "src/v2_dynamics.py": "5f841ed173d0d763b6912749eeedb990b27ad8dae126463561515094fc55419d",
+    "src/v2_figures.py": "0a4aa6a6a8b08fc327e8443c74df090214c722eace02fd8c7f75df4e81d982bc",
+    "src/v2_manifest.py": "5c3e5c32c2453031cf9f16a1a6a075b4d8ab3c55f3f02fc46b40313011b6a7ba",
+    "src/v2_paper_audit.py": "d82e83c78af62e280135c0e32717983a4b14afca45fe59822fa8f76c86bd4fe0",
+    "src/v2_pilot.py": "8a88f33b435c65a81640b8bc264d18b09725b737cda668ab1fbab828dd11d434",
+    "src/v2_pipeline.py": "94c5c5c33b6eb68e21fe936be6570d2744185169280fae870da6855280e7a6ca",
+    "src/v2_report.py": "e83f1cb6fcec62a69587e1ad17534a5011380d1ad0549fbc05fd4b46758e8477",
+    "src/vocab.py": "9125b35c37eaaca487b86014b7cb29aadeb7aa89e9ec0e73f5528b5b72e7909a",
+    "scripts/download_wu.py": "9b14d15bb5208aa57088bd6ba8d1a850da7c271615a3b615b22933fab2c659f6",
+    "scripts/m2_410m_gated_extract.sh": "4e6403c95214d78919ce3b732b40ece07611ae968a7a2c7709dd7613a399c4a4",
+    "scripts/m3_1b_gated.sh": "51a4bd16f4cf89792d42682d0952b48b891dcaa1cd426b8e62e989d7c7672211",
+    "scripts/m3_410m_download.sh": "54bbb5a49f15c409f376a9ae30729af9919d871e96b4a39528332a052230ebc5"
+   }
+  },
+  "input_sha256": {
+   "paper/main.md": "f0180a248edd74bc477df35799a7b274adfca40e94f0e902d93ce2211adefd5a",
+   "paper/appendix.md": "9f651115fc39269c1ed72964b49d02b332cc3112c03127d9905dc5af8746a806",
+   "paper/outline.md": "c6f84621409d22d005940a83a2cc533126c8186630bc94d33588ee9197e79dcc",
+   "paper/glossary.md": "8c676bf4320597749e4312a7547f5e513f0828febf083e4e4ae8caaf906f7606",
+   "paper/category_positioning.md": "e8d34414728a8d52df6bbca08ada64db4793d0e916bbac319b1b3270ce77ad4f",
+   "notes/draft_revision_plan_v2.md": "782f99e09c264387097f6f3b0b6469e46842c4ec66372d98711796ac02ff9a36"
+  },
+  "vocab_sha256": {}
+ }
+}

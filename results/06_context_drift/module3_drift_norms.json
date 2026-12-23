@@ -1,0 +1,277 @@
+{
+ "config": {
+  "created": "2026-12-07",
+  "analysis_status": "descriptive joint readout of frozen artifacts",
+  "common_steps": [
+   0,
+   128,
+   512,
+   2000,
+   143000
+  ],
+  "new_computation": false,
+  "fields": [
+   "drift_norm_obs_median",
+   "drift_norm_pred_median",
+   "magnitude_ratio_final_median"
+  ],
+  "sha256_before": {
+   "module3_drift.json": "7893469dbba51caaa58adf190bccda397643e299f9b7786dd16f64950ae73b0b",
+   "module3_drift_410m.json": "cf55ddb950c51836a6eba69569906ead7454c5f6cb588a38c2cffc5217be8d71",
+   "module3_drift_1b.json": "ea300ce5bb068f584102d534b09e03838fa8500ebd2fe0325f2f216ba6d7456e"
+  },
+  "sha256_after": {
+   "module3_drift.json": "7893469dbba51caaa58adf190bccda397643e299f9b7786dd16f64950ae73b0b",
+   "module3_drift_410m.json": "cf55ddb950c51836a6eba69569906ead7454c5f6cb588a38c2cffc5217be8d71",
+   "module3_drift_1b.json": "ea300ce5bb068f584102d534b09e03838fa8500ebd2fe0325f2f216ba6d7456e"
+  },
+  "sources_unchanged": true
+ },
+ "models": {
+  "pythia-160m": {
+   "source": "module3_drift.json",
+   "steps": {
+    "0": {
+     "drift_norm_obs_median": 2.823087453842163,
+     "drift_norm_pred_median": 0.8983722925186157,
+     "magnitude_ratio_final_median": 3.084367947367097
+    },
+    "128": {
+     "drift_norm_obs_median": 4.425169944763184,
+     "drift_norm_pred_median": 1.167466640472412,
+     "magnitude_ratio_final_median": 3.819034123697594
+    },
+    "512": {
+     "drift_norm_obs_median": 4.482438087463379,
+     "drift_norm_pred_median": 1.451778531074524,
+     "magnitude_ratio_final_median": 3.235556966378014
+    },
+    "2000": {
+     "drift_norm_obs_median": 10.225618362426758,
+     "drift_norm_pred_median": 2.6599550247192383,
+     "magnitude_ratio_final_median": 3.9982100517161263
+    },
+    "143000": {
+     "drift_norm_obs_median": 12.384703636169434,
+     "drift_norm_pred_median": 2.9492743015289307,
+     "magnitude_ratio_final_median": 3.7760751089065416
+    }
+   },
+   "magnitude_ratio_range_all_available_steps": [
+    3.084367947367097,
+    3.9982100517161263
+   ]
+  },
+  "pythia-410m": {
+   "source": "module3_drift_410m.json",
+   "steps": {
+    "0": {
+     "drift_norm_obs_median": 2.499882698059082,
+     "drift_norm_pred_median": 0.7831743359565735,
+     "magnitude_ratio_final_median": 3.1809465598144504
+    },
+    "128": {
+     "drift_norm_obs_median": 4.361664295196533,
+     "drift_norm_pred_median": 0.9836677312850952,
+     "magnitude_ratio_final_median": 4.29921496908048
+    },
+    "512": {
+     "drift_norm_obs_median": 5.308715343475342,
+     "drift_norm_pred_median": 1.4455877542495728,
+     "magnitude_ratio_final_median": 3.6735806348337077
+    },
+    "2000": {
+     "drift_norm_obs_median": 10.0682373046875,
+     "drift_norm_pred_median": 2.7858529090881348,
+     "magnitude_ratio_final_median": 4.20046514956501
+    },
+    "143000": {
+     "drift_norm_obs_median": 20.26244354248047,
+     "drift_norm_pred_median": 5.466381549835205,
+     "magnitude_ratio_final_median": 3.520575010715385
+    }
+   },
+   "magnitude_ratio_range_all_available_steps": [
+    3.1809465598144504,
+    4.29921496908048
+   ]
+  },
+  "pythia-1b": {
+   "source": "module3_drift_1b.json",
+   "steps": {
+    "0": {
+     "drift_norm_obs_median": 4.075392246246338,
+     "drift_norm_pred_median": 0.8032786250114441,
+     "magnitude_ratio_final_median": 4.9304943433606905
+    },
+    "2": {
+     "drift_norm_obs_median": 4.075425148010254,
+     "drift_norm_pred_median": 0.803313136100769,
+     "magnitude_ratio_final_median": 4.930621899663388
+    },
+    "8": {
+     "drift_norm_obs_median": 4.018514156341553,
+     "drift_norm_pred_median": 0.7878421545028687,
+     "magnitude_ratio_final_median": 4.945547575799043
+    },
+    "32": {
+     "drift_norm_obs_median": 2.6612460613250732,
+     "drift_norm_pred_median": 0.6719023585319519,
+     "magnitude_ratio_final_median": 4.17419225585718
+    },
+    "64": {
+     "drift_norm_obs_median": 4.728907108306885,
+     "drift_norm_pred_median": 1.5382781028747559,
+     "magnitude_ratio_final_median": 3.1939319812819758
+    },
+    "128": {
+     "drift_norm_obs_median": 6.652432441711426,
+     "drift_norm_pred_median": 1.3876298666000366,
+     "magnitude_ratio_final_median": 4.504646241491776
+    },
+    "256": {
+     "drift_norm_obs_median": 7.5741167068481445,
+     "drift_norm_pred_median": 2.0279483795166016,
+     "magnitude_ratio_final_median": 3.881046297325596
+    },
+    "512": {
+     "drift_norm_obs_median": 8.367778778076172,
+     "drift_norm_pred_median": 2.6610584259033203,
+     "magnitude_ratio_final_median": 3.20923197698625
+    },
+    "1000": {
+     "drift_norm_obs_median": 10.956212997436523,
+     "drift_norm_pred_median": 2.631347894668579,
+     "magnitude_ratio_final_median": 3.8730669935214332
+    },
+    "2000": {
+     "drift_norm_obs_median": 22.558908462524414,
+     "drift_norm_pred_median": 5.026503086090088,
+     "magnitude_ratio_final_median": 4.770560807200518
+    },
+    "3000": {
+     "drift_norm_obs_median": 29.79633140563965,
+     "drift_norm_pred_median": 6.482093334197998,
+     "magnitude_ratio_final_median": 5.081304726621732
+    },
+    "4000": {
+     "drift_norm_obs_median": 39.175025939941406,
+     "drift_norm_pred_median": 8.625619888305664,
+     "magnitude_ratio_final_median": 4.902956435135298
+    },
+    "5000": {
+     "drift_norm_obs_median": 46.11321258544922,
+     "drift_norm_pred_median": 9.802894592285156,
+     "magnitude_ratio_final_median": 4.799889817973813
+    },
+    "8000": {
+     "drift_norm_obs_median": 62.910850524902344,
+     "drift_norm_pred_median": 12.376387596130371,
+     "magnitude_ratio_final_median": 5.044561930063094
+    },
+    "16000": {
+     "drift_norm_obs_median": 83.40737915039062,
+     "drift_norm_pred_median": 19.348371505737305,
+     "magnitude_ratio_final_median": 4.4626832982101545
+    },
+    "32000": {
+     "drift_norm_obs_median": 89.82405853271484,
+     "drift_norm_pred_median": 21.757963180541992,
+     "magnitude_ratio_final_median": 4.129758815851896
+    },
+    "64000": {
+     "drift_norm_obs_median": 86.52193450927734,
+     "drift_norm_pred_median": 18.580568313598633,
+     "magnitude_ratio_final_median": 4.121061983594066
+    },
+    "143000": {
+     "drift_norm_obs_median": 55.243255615234375,
+     "drift_norm_pred_median": 13.701454162597656,
+     "magnitude_ratio_final_median": 3.792927509243537
+    }
+   },
+   "magnitude_ratio_range_all_available_steps": [
+    3.1939319812819758,
+    5.081304726621732
+   ]
+  }
+ },
+ "scale_ordering_at_common_steps": {
+  "0": {
+   "models_ascending_size": [
+    "pythia-160m",
+    "pythia-410m",
+    "pythia-1b"
+   ],
+   "obs_norm_medians": [
+    2.823087453842163,
+    2.499882698059082,
+    4.075392246246338
+   ],
+   "strictly_increasing_with_scale": false,
+   "pythia_1b_is_largest": true
+  },
+  "128": {
+   "models_ascending_size": [
+    "pythia-160m",
+    "pythia-410m",
+    "pythia-1b"
+   ],
+   "obs_norm_medians": [
+    4.425169944763184,
+    4.361664295196533,
+    6.652432441711426
+   ],
+   "strictly_increasing_with_scale": false,
+   "pythia_1b_is_largest": true
+  },
+  "512": {
+   "models_ascending_size": [
+    "pythia-160m",
+    "pythia-410m",
+    "pythia-1b"
+   ],
+   "obs_norm_medians": [
+    4.482438087463379,
+    5.308715343475342,
+    8.367778778076172
+   ],
+   "strictly_increasing_with_scale": true,
+   "pythia_1b_is_largest": true
+  },
+  "2000": {
+   "models_ascending_size": [
+    "pythia-160m",
+    "pythia-410m",
+    "pythia-1b"
+   ],
+   "obs_norm_medians": [
+    10.225618362426758,
+    10.0682373046875,
+    22.558908462524414
+   ],
+   "strictly_increasing_with_scale": false,
+   "pythia_1b_is_largest": true
+  },
+  "143000": {
+   "models_ascending_size": [
+    "pythia-160m",
+    "pythia-410m",
+    "pythia-1b"
+   ],
+   "obs_norm_medians": [
+    12.384703636169434,
+    20.26244354248047,
+    55.243255615234375
+   ],
+   "strictly_increasing_with_scale": true,
+   "pythia_1b_is_largest": true
+  }
+ },
+ "finding": {
+  "strictly_increasing_with_scale_at_every_common_step": false,
+  "pythia_1b_largest_at_every_common_step": true,
+  "supports_general_drift_norms_growing_with_scale_claim": false,
+  "wording_decision": "remove general scale-growth claim; report the qualified ordering"
+ }
+}

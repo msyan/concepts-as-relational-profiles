@@ -1,0 +1,183 @@
+{
+ "version": "v2",
+ "created": "2026-12-09",
+ "status": "frozen_before_new_results",
+ "base_code_commit": "13e32fef1bdd737637131d37db70707940cdfa6e",
+ "center_scope": "split_A",
+ "legacy_center_scope": "all_concepts",
+ "alpha": 1.0,
+ "seed": 42,
+ "bootstrap": {
+  "n_resamples": 10000,
+  "ci_percentiles": [
+   2.5,
+   97.5
+  ],
+  "p_value": "two-sided sign-tail with plus-one finite-resampling correction; never report p=0",
+  "unit": "paired held-out concepts unless otherwise stated"
+ },
+ "models": {
+  "static": [
+   "gpt2-small"
+  ],
+  "dynamics": [
+   "pythia-70m",
+   "pythia-160m",
+   "pythia-410m"
+  ],
+  "ablation": [
+   "pythia-160m"
+  ],
+  "crosslayer": [
+   "pythia-70m",
+   "pythia-160m"
+  ],
+  "bridge": [
+   "pythia-160m",
+   "pythia-410m",
+   "pythia-1b"
+  ]
+ },
+ "steps": {
+  "dynamics": [
+   0,
+   2,
+   8,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1000,
+   2000,
+   3000,
+   4000,
+   5000,
+   8000,
+   16000,
+   32000,
+   64000,
+   143000
+  ],
+  "battery": [
+   0,
+   128,
+   512,
+   2000,
+   143000
+  ],
+  "ablation": [
+   128,
+   2000,
+   8000,
+   64000,
+   143000
+  ],
+  "crosslayer": [
+   0,
+   128,
+   512,
+   2000,
+   143000
+  ],
+  "bridge_main": [
+   0,
+   128,
+   512,
+   2000,
+   143000
+  ],
+  "bridge_1b": [
+   0,
+   2,
+   8,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1000,
+   2000,
+   3000,
+   4000,
+   5000,
+   8000,
+   16000,
+   32000,
+   64000,
+   143000
+  ]
+ },
+ "static": {
+  "headline": "GPT-2 final layer, high-frequency probes n=50, centered zero-shot cosine on split B",
+  "n_grid": [
+   5,
+   10,
+   20,
+   50,
+   100,
+   200,
+   500
+  ],
+  "greedy_selection": "split-A profiles only at final layer; split B evaluation only"
+ },
+ "battery": {
+  "greedy_selection": "split-A profiles at step 143000 final layer, separately per model; freeze order for all checkpoints",
+  "status": "final-A-referenced post-hoc battery, not a preregistered across-training validation"
+ },
+ "ablation": {
+  "top_k": 10,
+  "intervention": "zero ablation at blocks.l.attn.hook_z",
+  "random_seeds": [
+   42,
+   43,
+   44
+  ],
+  "conditions_per_checkpoint": [
+   "induction_top10",
+   "random_42",
+   "random_43",
+   "random_44"
+  ],
+  "delta": "determinacy_ablated - determinacy_baseline, per held-out concept",
+  "dynamic_interactions": {
+   "decline": "delta_8000 - delta_128",
+   "late_recovery": "delta_143000 - delta_64000"
+  },
+  "scope": "immediate necessary contribution of measured heads at measured checkpoints; not a causal exclusion of training-history drivers"
+ },
+ "crosslayer": {
+  "direct_reference": "direct-ridge reference, not a theoretical ceiling",
+  "profile_permutations": 20,
+  "direct_permutations": 20,
+  "residual_profile_permutations": 10,
+  "cross_fitting": "fixed 5-fold KFold within split A, shuffle=true, random_state=42; full-A direct fit for split B",
+  "residual_primary_metric": "held-out pooled residual R2 = 1 - sum squared residual prediction error / sum squared residual target norm; zero prediction has R2=0",
+  "residual_secondary_metric": "per-concept cosine between predicted and observed held-out residuals",
+  "primary_summary": "off-diagonal cells; diagonal residual denominators are reported as diagnostics",
+  "scope": "incremental information beyond direct-linear prediction only"
+ },
+ "bridge": {
+  "formal_criterion_steps": [
+   128,
+   143000
+  ],
+  "other_steps": "descriptive",
+  "criterion": "headline exceeds every one of five controls with paired word-bootstrap 95% CI lower bound > 0; control-word comparison unpaired"
+ },
+ "robustness": {
+  "rbf": "median-heuristic gamma only; no nested tuning and no general nonlinear-adequacy claim",
+  "effective_rank": "all-400 concept cloud remains descriptive; split-A version is sensitivity analysis"
+ },
+ "compositionality": {
+  "raw": "mean cos(d1+d2,d12)",
+  "aggregate_additive_gain": "mean composition - max(mean baseline_d1, mean baseline_d2)",
+  "oracle_diagnostic": "per-chain composition - max(per-chain baseline_d1, per-chain baseline_d2); sensitivity only, not a replacement primary metric"
+ },
+ "protected_outputs": [
+  "results/",
+  "paper/main.md",
+  "paper/figures/"
+ ],
+ "new_output_root": "results_v2/"
+}

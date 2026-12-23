@@ -1,0 +1,15 @@
+numpy==2.5.3
+torch==2.14.0
+transformer-lens==3.9.0
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+Pillow==12.3.0
+huggingface_hub==1.32.0
+requests==2.34.2
+pandas==3.0.6
+datasets==5.0.1
+wordfreq==3.1.1
+einops==0.8.2
+tqdm==4.70.1
+pypdf==6.9.1
