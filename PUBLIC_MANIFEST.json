@@ -2,7 +2,7 @@
   "release_version": "1.0.0",
   "publication_date": "2026-12-23",
   "file_count": 249,
-  "total_bytes": 96179051,
+  "total_bytes": 96180942,
   "files": [
     {
       "path": ".gitignore",
@@ -221,8 +221,8 @@
     },
     {
       "path": "paper/main.md",
-      "bytes": 50770,
-      "sha256": "f0180a248edd74bc477df35799a7b274adfca40e94f0e902d93ce2211adefd5a"
+      "bytes": 50776,
+      "sha256": "b8b99a2ff706edf229ff3b098ada6bc20c084a743d113780c843e26f58cde637"
     },
     {
       "path": "paper/outline.md",
@@ -331,18 +331,18 @@
     },
     {
       "path": "release/manuscript/concepts-as-relational-profiles.md",
-      "bytes": 50429,
-      "sha256": "47dee28fa51d0133082ba2a3c542cf5916989cd5af27c78d26eb53eb644a5bd5"
+      "bytes": 50449,
+      "sha256": "a0d4ac20f909708833d33b533dfa5804e26f0e4d1d768b41aa71d0f3ded2cf0a"
     },
     {
       "path": "release/manuscript/concepts-as-relational-profiles.pdf",
-      "bytes": 301522,
-      "sha256": "1c555e7f2a3bd7d8bf787805a655f6cc747b06948ea40cbda01eb2ec32d2d246"
+      "bytes": 303282,
+      "sha256": "78ec9b822335f620cd9dcf7aa2a393f1c5294a3e5afd9ddae19fb345e36d1555"
     },
     {
       "path": "release/manuscript/main.md",
-      "bytes": 35892,
-      "sha256": "5ffa9b322c26ef7d711ac27edd051fe00db3bcfc460835af052ec3ed6a180a5c"
+      "bytes": 35905,
+      "sha256": "dc19765f9fe780ab321ca4086570767b28c06dcbbd527c3a372839498ea8f498"
     },
     {
       "path": "release/manuscript/scientific_report.sty",
@@ -411,8 +411,8 @@
     },
     {
       "path": "release/scripts/build_manuscript.py",
-      "bytes": 12680,
-      "sha256": "16ab2885ff0ea5ae7db7f4fa67a4756f2aba2d6a2bbf42966a24599c4bcf2159"
+      "bytes": 12772,
+      "sha256": "6dfd7a7522bcaa91ab3d9fa569b6cf90b3c4b6febc58d9b5df04c67a7f0431d9"
     },
     {
       "path": "requirements.txt",

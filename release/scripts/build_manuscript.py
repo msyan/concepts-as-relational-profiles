@@ -240,14 +240,14 @@ def markdown_to_latex(text: str, title: str, metadata: dict) -> str:
 \fancyhead[R]{\small\textit{Concepts as Relational Profiles}}
 \hypersetup{hypertexnames=false,pdftitle={TITLE},pdfauthor={AUTHOR},pdfsubject={Exploratory research report on relational representations in language models},pdfkeywords={language models, interpretability, relational profiles, directional decodability, Yoneda, Pythia}}
 \begin{document}
-\makereporttitle{MAINTITLE}{SUBTITLE}{AUTHOR}{AFFILIATION \\ Public research report --- not peer reviewed}{DATE}
+\makereporttitle{MAINTITLE}{SUBTITLE}{AUTHOR}{AFFILIATION \\ \href{mailto:EMAIL}{\nolinkurl{EMAIL}} \\ Public research report --- not peer reviewed}{DATE}
 \pagenumbering{roman}
 \tableofcontents
 \clearpage
 \pagenumbering{arabic}
 """
     preamble = preamble.replace("MAINTITLE", latex_escape(main_title)).replace("SUBTITLE", latex_escape(subtitle))
-    preamble = preamble.replace("AFFILIATION", latex_escape(metadata["author_affiliation"])).replace("DATE", latex_escape(metadata["publication_date"]))
+    preamble = preamble.replace("AFFILIATION", latex_escape(metadata["author_affiliation"])).replace("EMAIL", latex_escape(metadata["email"])).replace("DATE", latex_escape(metadata["publication_date"]))
     preamble = preamble.replace("TITLE", latex_escape(title)).replace("AUTHOR", latex_escape(metadata["author_name"]))
     return preamble + "\n" + "\n\n".join(output) + "\n\\end{document}\n"
 

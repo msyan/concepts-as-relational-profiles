@@ -1,6 +1,6 @@
 # Concepts as Relational Profiles: An Exploratory Study of Directional Decodability and Language-Model Training Dynamics
 
-_Mengshi Yan · Public research report · 2026-12-23 · Not peer reviewed_
+_Mengshi Yan · msyan@pku.edu.cn · Public research report · 2026-12-23 · Not peer reviewed_
 
 _Code and frozen results: https://github.com/msyan/concepts-as-relational-profiles · Archival DOI: 10.5281/zenodo.25550935_
 

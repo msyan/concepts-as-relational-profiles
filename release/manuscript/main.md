@@ -1,6 +1,6 @@
 # Concepts as Relational Profiles: An Exploratory Study of Directional Decodability and Language-Model Training Dynamics
 
-_{{AUTHOR_NAME}} · Public research report · {{PUBLICATION_DATE}} · Not peer reviewed_
+_{{AUTHOR_NAME}} · {{EMAIL}} · Public research report · {{PUBLICATION_DATE}} · Not peer reviewed_
 
 _Code and frozen results: {{REPOSITORY_URL}} · Archival DOI: {{ZENODO_DOI}}_
 

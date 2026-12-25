@@ -1,6 +1,6 @@
 # Concepts as Relational Profiles: Developmental Dynamics of a Yoneda-Inspired Structure in Language Models
 
-*Working draft, venue-agnostic. Author information withheld. This revision uses the split-A-only v2 protocol throughout. The [analysis map](../README.md#analysis-map) links claims to versioned evidence, and the [appendix](appendix.md) contains full protocols, numerical tables, and additional diagnostics. Repository and archival-DOI information will be added upon public release.*
+*Mengshi Yan · msyan@pku.edu.cn · Working draft, venue-agnostic. This revision uses the split-A-only v2 protocol throughout. The [analysis map](../README.md#analysis-map) links claims to versioned evidence, and the [appendix](appendix.md) contains full protocols, numerical tables, and additional diagnostics. Repository and archival-DOI information will be added upon public release.*
 
 ## Abstract
 
